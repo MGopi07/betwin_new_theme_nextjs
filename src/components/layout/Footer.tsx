@@ -49,7 +49,7 @@ export function Footer() {
                   </a>
                 </li>
               )}
-              {phone && (
+              {phone && typeof phone === "string" && (
                 <li>
                   <a href={phoneHref} className="contact-tile">
                     <span className="icon-badge">

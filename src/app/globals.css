@@ -1,26 +1,82 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../styles/design-system.css" layer(components);
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-night: #08080A;
+  --color-deep: #050506;
+  --color-surface: #121215;
+  --color-royal: #18181C;
+  --color-line: #222226;
+  --color-purple: #E4063B;
+  --color-gold: #E4063B;
+  --color-amber: #FF2E5D;
+  --color-red: #E4063B;
+  --color-silver: #E2E8F0;
+  --color-snow: #FFFFFF;
+  --color-muted: #A3A3B2;
+  --color-ink: #FFFFFF;
+  --color-whatsapp: #25D366;
+  --color-logoTeal: #E4063B;
+  --color-logoTealGlow: #FF2E5D;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --radius-card: 20px;
+  --radius-panel: 28px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Override design-system font tokens with next/font CSS variables */
+:root {
+  --font-heading: var(--font-outfit), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Modern Web Guidance: CSS Scroll-Driven Progress Indicator */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes grow-scroll-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    #scrollProgress {
+      transform-origin: 0 50%;
+      animation: grow-scroll-progress auto linear;
+      animation-timeline: scroll();
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Modern Web Guidance: Defer rendering off-screen below-the-fold sections */
+.section-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 640px;
+}
+
+/* Performance & Accessibility Overrides */
+.ambient::before,
+.ambient::after {
+  filter: none !important;
+  background: radial-gradient(circle, rgba(228, 6, 59, 0.22) 0%, transparent 70%) !important;
+}
+
+.btn-secondary {
+  color: #ff4d79;
+}
+
+.btn-secondary:hover {
+  color: #ff7094;
+}
+
+@media (min-width: 1025px) {
+  #menuBtn,
+  #menuBackdrop,
+  #mobileMenu {
+    display: none;
+  }
 }

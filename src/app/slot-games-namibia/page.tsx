@@ -381,7 +381,7 @@ export default function SlotGamesNamibiaPage() {
 
               {/* Unclipped High-End Floating Artwork */}
               <Image
-                src="/images/slot/online_slots_showcase.webp"
+                src="/images/slot-new/2.png"
                 width={730}
                 height={505}
                 loading="lazy"
@@ -512,7 +512,7 @@ export default function SlotGamesNamibiaPage() {
 
               {/* Unclipped High-End Floating Artwork */}
               <Image
-                src="/images/slot/real_money_slots_showcase.webp"
+                src="/images/slot-new/3.png"
                 width={730}
                 height={460}
                 loading="lazy"
@@ -547,7 +547,7 @@ export default function SlotGamesNamibiaPage() {
             </p>
 
             {/* Feature Cards Grid */}
-            <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            {/* <div className="mt-6 grid gap-3 sm:grid-cols-3">
               <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 transition-all hover:border-gold/30 hover:bg-white/[0.06]">
                 <div className="flex items-center gap-2 text-gold">
                   <Icon name="zap" />
@@ -581,7 +581,7 @@ export default function SlotGamesNamibiaPage() {
                   From low stakes to VIP high roller spins
                 </p>
               </div>
-            </div>
+            </div> */}
 
             {/* Responsible Gaming Notice */}
             <div className="mt-6 rounded-2xl border border-gold/30 bg-crimson-deep/40 p-4.5 backdrop-blur-sm">
@@ -659,7 +659,7 @@ export default function SlotGamesNamibiaPage() {
 
               {/* Unclipped High-End Floating Artwork */}
               <Image
-                src="/images/slot/how_to_play_slots.webp"
+                src="/images/slot-new/4.png"
                 width={630}
                 height={710}
                 loading="lazy"

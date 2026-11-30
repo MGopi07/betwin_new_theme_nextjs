@@ -111,37 +111,37 @@ const regCards = [
     step: "STEP 01",
     title: "Visit the Betwin website.",
     desc: "Navigate to the official Betwin platform using your desktop or mobile browser.",
-    img: "/images/lucky6/step1.jpg",
+    img: "/images/lucky6-new/step1.webp",
   },
   {
     step: "STEP 02",
     title: "Select the registration option.",
     desc: "Select the registration option provided on the Betwin platform.",
-    img: "/images/lucky6/step2.png",
+    img: "/images/lucky6-new/step2.webp",
   },
   {
     step: "STEP 03",
     title: "Enter the information requested in the registration form.",
     desc: "Fill in the required information requested in the registration form.",
-    img: "/images/lucky6/step3.png",
+    img: "/images/lucky6-new/step3.webp",
   },
   {
     step: "STEP 04",
     title: "Complete any required verification.",
     desc: "Follow the verification steps provided on the platform.",
-    img: "/images/lucky6/step4.png",
+    img: "/images/lucky6-new/step4.webp",
   },
   {
     step: "STEP 05",
     title: "Read and accept the applicable terms and conditions.",
     desc: "Review and accept the applicable terms and conditions before proceeding.",
-    img: "/images/lucky6/step5.png",
+    img: "/images/lucky6-new/step5.webp",
   },
   {
     step: "STEP 06",
     title: "Log in to your account and explore the available games.",
     desc: "Log in to your account and explore Lucky 6 and other available games across the platform.",
-    img: "/images/lucky6/step6.png",
+    img: "/images/lucky6-new/step6.webp",
   },
 ];
 
@@ -520,33 +520,55 @@ export default function Lucky6GameNamibiaPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2">
-            {guideCards.map((card, idx) => (
-              <div
-                key={idx}
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_16px_36px_-8px_rgba(228,6,59,0.25)] flex flex-col md:flex-row items-center gap-6"
-              >
-                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+            {guideCards.map((card, idx) => {
+              const badges = [
+                "Number Format",
+                "Colour Options",
+                "Round Timing",
+                "Result Check",
+              ];
+              return (
+                <div
+                  key={card.title}
+                  className="group relative flex flex-col sm:flex-row items-center gap-5 sm:gap-6 overflow-hidden rounded-2xl border border-white/10 bg-surface/55 p-5 sm:p-6 backdrop-blur-md shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-gold/30 hover:bg-surface/80 hover:shadow-[0_18px_40px_-10px_rgba(228,6,59,0.22)]"
+                >
+                  <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-gold/70 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
-                <div className="relative aspect-square w-full md:w-56 lg:w-64 shrink-0 overflow-hidden flex items-center justify-center p-2">
-                  <Image
-                    src={card.img}
-                    alt={card.title}
-                    fill
-                    className="object-contain p-1 transition-transform duration-500 group-hover:scale-110 drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)]"
-                  />
-                </div>
+                  <div className="relative aspect-square w-48 sm:w-52 lg:w-56 shrink-0 flex items-center justify-center">
+                    <div
+                      className="pointer-events-none absolute inset-3 rounded-full bg-crimson/20 blur-2xl transition-opacity duration-300 group-hover:bg-crimson/30"
+                      aria-hidden="true"
+                    />
+                    <div
+                      className="pointer-events-none absolute inset-6 rounded-full bg-gold/15 blur-xl"
+                      aria-hidden="true"
+                    />
+                    <Image
+                      src={card.img}
+                      alt={card.title}
+                      fill
+                      sizes="(max-width: 640px) 192px, (max-width: 1024px) 208px, 224px"
+                      className="object-contain p-1 transition-transform duration-500 group-hover:scale-105 drop-shadow-[0_12px_24px_rgba(0,0,0,0.85)]"
+                    />
+                  </div>
 
-                <div className="flex-1 min-w-0">
-                  <h3 className="font-display text-lg font-bold text-white group-hover:text-gold transition-colors duration-300">
-                    {card.title}
-                  </h3>
-                  <p className="mt-2.5 text-xs text-white/75 leading-relaxed">
-                    {card.desc}
-                  </p>
+                  <div className="flex-1 min-w-0 text-center sm:text-left">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-gold/20 bg-gold/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-gold">
+                      <span>{String(idx + 1).padStart(2, "0")}</span>
+                      <span className="h-1 w-1 rounded-full bg-gold/60" />
+                      <span>{badges[idx]}</span>
+                    </div>
+                    <h3 className="mt-2.5 font-display text-lg font-bold text-white transition-colors duration-300 group-hover:text-gold">
+                      {card.title}
+                    </h3>
+                    <p className="mt-2 text-[13px] leading-relaxed text-white/75">
+                      {card.desc}
+                    </p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -650,23 +672,29 @@ export default function Lucky6GameNamibiaPage() {
             {regCards.map((c, idx) => (
               <div
                 key={idx}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-4 sm:p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_16px_36px_-8px_rgba(228,6,59,0.25)] min-h-[380px] sm:min-h-[420px]"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-[#18181f]/95 via-[#101014]/95 to-[#0a0a0c]/98 p-4 sm:p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_16px_36px_-8px_rgba(228,6,59,0.3)] min-h-[380px] sm:min-h-[420px]"
               >
+                {/* Brand top glow line */}
                 <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
                 <div>
-                  <div className="relative h-56 sm:h-64 w-full overflow-hidden rounded-2xl bg-gradient-to-b from-white/[0.04] to-black/60 border border-white/5">
+                  <div className="relative h-56 sm:h-64 w-full overflow-hidden rounded-2xl bg-gradient-to-b from-white/[0.04] to-black/80 border border-white/5">
                     <Image
                       src={c.img}
                       alt={c.title}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
-                    <span className="absolute bottom-3 left-3 rounded-full border border-crimson/40 bg-crimson/90 px-3.5 py-1.5 font-display text-xs font-bold text-white shadow-lg backdrop-blur-sm">
+                    {/* Atmospheric brand vignette tying the imagery into dark BETWIN theme */}
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a0a0c] via-black/30 to-transparent opacity-90" />
+                    <div className="pointer-events-none absolute inset-0 bg-radial-gradient from-transparent via-transparent to-crimson/10 mix-blend-color-dodge opacity-60" />
+
+                    <span className="absolute bottom-3 left-3 rounded-full border border-crimson/50 bg-crimson/90 px-3.5 py-1.5 font-display text-xs font-bold text-white shadow-[0_0_12px_rgba(228,6,59,0.5)] backdrop-blur-md">
                       {c.step}
                     </span>
                   </div>
+
                   <div className="mt-5 px-1">
                     <h3 className="font-display text-base sm:text-lg font-bold text-white group-hover:text-gold transition-colors duration-300">
                       {c.title}

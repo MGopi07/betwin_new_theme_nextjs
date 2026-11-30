@@ -145,7 +145,7 @@ export function HeroSlider() {
             />
 
             <Image
-              src="/images/new_banner/casino-new.png"
+              src="/images/new_banner/casino-update.png"
               alt="BETWIN premium games showcase"
               width={700}
               height={700}
@@ -210,7 +210,7 @@ export function HeroSlider() {
           <div className="hero-visual" data-parallax="0.06" aria-hidden="true">
             <div className="absolute inset-[12%] rounded-full bg-gold/20 blur-3xl" />
             <Image
-              src="/images/new_banner/aviatorr.png"
+              src="/images/new_banner/aviator-new.png"
               alt=""
               width={700}
               height={700}
@@ -221,7 +221,7 @@ export function HeroSlider() {
             />
             {/* <div className="absolute inset-[3%] rounded-full border border-gold/25" /> */}
             {/* <div className="absolute inset-[15%] rounded-full border border-gold/20" /> */}
-            <div className="float-chip right-0 top-[10%] sm:right-[2%]">
+            {/* <div className="float-chip right-0 top-[10%] sm:right-[2%]">
               <span className="icon-circle">
                 <Icon name="zap" />
               </span>
@@ -231,7 +231,7 @@ export function HeroSlider() {
                   Real-time cash-out
                 </span>
               </span>
-            </div>
+            </div> */}
           </div>
         </article>
 

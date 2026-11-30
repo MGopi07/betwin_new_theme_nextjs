@@ -381,7 +381,7 @@ export default function SlotGamesNamibiaPage() {
 
               {/* Unclipped High-End Floating Artwork */}
               <Image
-                src="/images/slot-new/6.png"
+                src="/images/slot-new/8.png"
                 width={730}
                 height={505}
                 loading="lazy"

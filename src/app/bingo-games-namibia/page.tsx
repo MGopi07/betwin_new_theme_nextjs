@@ -9,9 +9,9 @@ import { getRouteUrl } from "@/data/site";
 import type { IconName } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Play Bingo Online Namibia | Real Money Bingo Games | Betwin",
+  title: "Play Bingo Games Online in Namibia | Betwin",
   description:
-    "Explore Bingo Games Online in Namibia with Betwin. Discover 75-ball and 90-ball bingo formats, mobile gameplay, secure banking, and expert beginner advice.",
+    "Play Bingo Games Online in Namibia with Betwin. Enjoy exciting bingo games, simple gameplay, and a smooth online experience across your preferred devices.",
   keywords: [
     "Bingo Games Online in Namibia",
     "Play Bingo Online Namibia",
@@ -32,84 +32,84 @@ const advantages: AdvantageItem[] = [
   {
     icon: "sparkles",
     title: "CONVENIENT ACCESS",
-    desc: "Play whenever a game is available without travelling to a physical venue.",
+    desc: "You can explore supported games without travelling to a physical bingo venue.",
   },
   {
     icon: "layout-grid",
     title: "MULTIPLE WAYS TO PLAY",
-    desc: "Explore different versions of bingo, from traditional cards to newer online layouts.",
+    desc: "Different bingo formats can provide different card layouts, number ranges and winning conditions.",
   },
   {
     icon: "smartphone",
     title: "DEVICE FLEXIBILITY",
-    desc: "Use a desktop computer, tablet or compatible smartphone to participate.",
+    desc: "Where supported, you can access online bingo through a desktop, tablet or smartphone.",
   },
   {
     icon: "compass",
     title: "EASY GAME DISCOVERY",
-    desc: "Browse through game categories and view basic information before entering.",
+    desc: "The online platform allows you to browse available options before deciding which game to explore.",
   },
   {
     icon: "wallet",
     title: "DIGITAL ACCOUNT MANAGEMENT",
-    desc: "Track game balance, deposit options, and account activity online.",
+    desc: "Your gaming account provides a central place for supported gaming and transaction functions.",
   },
   {
     icon: "shield-check",
     title: "FLEXIBLE ONLINE EXPERIENCE",
-    desc: "Choose when to play, which game format to explore, and how long to participate.",
+    desc: "You can access supported games when they are available to you instead of depending on the opening hours of a physical venue.",
   },
 ];
 
 const bingoFormats = [
   {
     title: "75-Ball Bingo",
-    desc: "75-ball bingo uses numbers from 1 to 75 and is played on a 5x5 grid with a free center space. Players complete lines, shapes, or full card patterns to win.",
+    desc: "75-ball bingo uses numbers from 1 to 75 and is commonly associated with a five-by-five card. The winning objective can vary depending on the game—check whether it requires a particular line, pattern or combination. A familiar choice for grid-based bingo lovers.",
     img: "/images/bingo/bingo_75.jpg",
     badge: "5x5 Grid",
   },
   {
     title: "90-Ball Bingo",
-    desc: "90-ball bingo features cards with 9 columns and 3 rows containing 15 numbers. Games award prizes across three exciting stages: 1 Line, 2 Lines, and Full House.",
+    desc: "90-ball bingo uses numbers from 1 to 90 and traditionally uses a ticket containing three rows. The format can involve different winning stages depending on the rules. Check the ticket layout and winning requirements displayed by the platform.",
     img: "/images/bingo/bingo_90.jpg",
-    badge: "3-Stage Wins",
+    badge: "3 Rows",
   },
   {
-    title: "Other Variations",
-    desc: "Specialized speed bingo, themed patterns, multi-card jackpot games, and innovative variants designed for rapid gameplay and dynamic payout structures.",
+    title: "Other Bingo Variations",
+    desc: "Online bingo does not have to follow only one format. Some games introduce alternative card designs, number ranges, patterns, visual interfaces or gameplay features, offering diverse options with distinct game rules.",
     img: "/images/bingo/bingo_other.jpg",
-    badge: "Fast Pace",
+    badge: "Varied Formats",
   },
 ];
 
 const mobileFeatures = [
   {
     title: "Sign In to Your Account",
-    desc: "Access your profile swiftly using touch biometric or standard login credentials.",
+    desc: "Quickly and securely access your gaming profile using your verified credentials on mobile.",
   },
   {
     title: "Browse Bingo Games",
-    desc: "Scan available live rooms, ticket prices, and starting countdown timers.",
+    desc: "Explore all supported bingo games and rooms directly from your mobile browser.",
   },
   {
     title: "View Game Details",
-    desc: "Check room rules, prize pools, participant counts, and pattern requirements.",
+    desc: "Inspect individual game rules, ticket structures, limits, and winning conditions on screen.",
   },
   {
     title: "Access Your Bingo Card",
-    desc: "Manage multiple active cards with clean zoom and high-contrast number displays.",
+    desc: "Display and view your active bingo cards and tickets clearly on your phone or tablet.",
   },
   {
     title: "Follow Called Numbers",
-    desc: "Watch live number callouts with automatic dabbing and instant winner notifications.",
+    desc: "Watch numbers drawn in real time with clear visual highlights on your digital ticket.",
   },
   {
     title: "Review Account Information",
-    desc: "Check balance adjustments, round histories, and active gaming limits.",
+    desc: "Monitor your account balances, activity history, and settings from a single view.",
   },
   {
     title: "Manage Account Functions",
-    desc: "Execute mobile deposits, submit cashouts, or contact customer support.",
+    desc: "Handle supported deposit methods, withdrawal requests, and player account services on mobile.",
   },
 ];
 
@@ -117,37 +117,37 @@ const registerSteps = [
   {
     step: "01",
     title: "Visit Betwin.co.na",
-    desc: "Open your browser and visit Betwin.co.na to access our bingo platform.",
+    desc: "Open the official Betwin website using a supported device and browser.",
   },
   {
     step: "02",
-    title: "Registration Option",
-    desc: "Click the register or sign-up button located in the top navigation bar.",
+    title: "Open Registration Option",
+    desc: "Select the registration or sign-up option provided on the platform.",
   },
   {
     step: "03",
-    title: "Complete Details",
-    desc: "Enter your personal details accurately into the secure registration form.",
+    title: "Complete Your Information",
+    desc: "Enter the details requested during registration. Make sure the information is accurate and belongs to you.",
   },
   {
     step: "04",
-    title: "Create Credentials",
-    desc: "Set a strong, unique password to safeguard your player profile.",
+    title: "Create Account Credentials",
+    desc: "Set up the required login information and create a secure password.",
   },
   {
     step: "05",
-    title: "Verification",
-    desc: "Complete SMS or email verification to confirm your identity.",
+    title: "Complete Any Verification",
+    desc: "If additional verification is requested, follow the instructions provided by the platform.",
   },
   {
     step: "06",
-    title: "Review Terms",
-    desc: "Read and accept the terms and conditions and responsible gaming policy.",
+    title: "Review the Terms",
+    desc: "Before using the account for gaming or transactions, review the applicable account, game and payment conditions.",
   },
   {
     step: "07",
-    title: "Access Bingo Section",
-    desc: "Log in to your newly created account and browse the available bingo rooms.",
+    title: "Access the Bingo Section",
+    desc: "After completing registration, sign in and explore the bingo games currently available to your account.",
   },
 ];
 
@@ -155,59 +155,59 @@ const loginSteps = [
   {
     step: "01",
     title: "Open Betwin.co.na",
-    desc: "Visit the official Betwin gaming platform on desktop or mobile.",
+    desc: "Visit the official Betwin platform using your preferred browser.",
   },
   {
     step: "02",
-    title: "Select Login",
-    desc: "Click the login button at the top right of the homepage.",
+    title: "Select Login or Sign In",
+    desc: "Click on the Login or Sign In option located on the platform.",
   },
   {
     step: "03",
-    title: "Enter Credentials",
-    desc: "Type in your registered mobile number or email and account password.",
+    title: "Enter Your Registered Credentials",
+    desc: "Provide your registered username, phone number or email, and password.",
   },
   {
     step: "04",
-    title: "Verification",
-    desc: "Complete two-factor authentication or captcha verification if requested.",
+    title: "Complete Any Requested Verification",
+    desc: "Follow on-screen prompts for any security verification if required.",
   },
   {
     step: "05",
-    title: "Access Account",
-    desc: "Enter your dashboard to manage funds, bonuses, and profile settings.",
+    title: "Access Your Account",
+    desc: "Log in to view your dashboard, game balance, and settings.",
   },
   {
     step: "06",
-    title: "Start Playing",
-    desc: "Navigate to the bingo lobby, pick your preferred game, and join the room.",
+    title: "Navigate to Available Bingo Games",
+    desc: "Browse the bingo section and choose a suitable game to play.",
   },
 ];
 
 const choosingCriteria = [
   {
     title: "Check the Number Range",
-    desc: "Understand which numbers can appear during the game (e.g., 1-75 vs 1-90).",
+    desc: "Understand which numbers can appear during the game (e.g. 1-75 or 1-90).",
   },
   {
     title: "Understand the Card",
-    desc: "Review the layout, grid size, and quantity of numbers on each individual ticket.",
+    desc: "Look at how the numbers are arranged on the ticket or card.",
   },
   {
     title: "Check the Winning Pattern",
-    desc: "Know whether winning requires horizontal lines, diagonal crosses, or a complete coverall.",
+    desc: "Know what needs to be completed for a winning result (line, pattern, or full card).",
   },
   {
     title: "Review the Entry Conditions",
-    desc: "Check the ticket price, minimum buy-ins, and maximum card limits per round.",
+    desc: "If the game requires a payment or ticket purchase, understand the amount before confirming.",
   },
   {
     title: "Consider Your Device",
-    desc: "Ensure the selected room's interface and card animations display smoothly on your screen.",
+    desc: "If you prefer mobile gaming, check that the game works properly on your device.",
   },
   {
     title: "Read the Game Rules",
-    desc: "Examine room-specific payout allocations, jackpot criteria, and auto-dabbing mechanics.",
+    desc: "The rules are the most reliable source of information for the particular game you are considering.",
   },
 ];
 
@@ -219,55 +219,55 @@ const comparisonRows = [
   },
   {
     feature: "Card / Ticket",
-    online: "Digital card or ticket with auto-dabbing",
-    traditional: "Physical paper card with manual marker",
+    online: "Digital card or ticket",
+    traditional: "Physical card or ticket",
   },
   {
     feature: "Number Calling",
-    online: "Numbers displayed electronically in real time",
-    traditional: "Numbers announced by a live caller",
+    online: "Numbers displayed electronically",
+    traditional: "Numbers announced at the venue",
   },
   {
     feature: "Participation",
-    online: "Account-based access anytime 24/7",
-    traditional: "Venue-based scheduled event sessions",
+    online: "Account-based access",
+    traditional: "Venue-based participation",
   },
   {
     feature: "Mobility",
-    online: "Play anywhere on compatible mobile devices",
-    traditional: "Requires physical attendance at the hall",
+    online: "Mobile access may be available",
+    traditional: "Requires physical attendance",
   },
   {
     feature: "Payments",
-    online: "Digital payment and instant wallet options",
-    traditional: "Cash or physical cashier counter",
+    online: "Digital transaction options may be available",
+    traditional: "Payment depends on the venue",
   },
 ];
 
 const whyBetwinCards = [
   {
     title: "Convenient Online Access",
-    desc: "Join active bingo games from anywhere in Namibia on smartphone, tablet, or PC.",
+    desc: "Online bingo allows you to explore supported games from a compatible device rather than travelling to a physical bingo venue.",
   },
   {
     title: "Different Bingo Options",
-    desc: "Explore 75-ball, 90-ball, and specialty speed variations with diverse themes.",
+    desc: "The available selection may include different bingo formats and game styles. Review options and choose based on rules and format.",
   },
   {
     title: "Mobile-Friendly Experience",
-    desc: "Optimized touch layout, crisp card rendering, and automated number marking.",
+    desc: "Where mobile access is supported, you can use a smartphone or tablet to browse the bingo section, view game information and play.",
   },
   {
     title: "Easy Game Discovery",
-    desc: "Transparent room information detailing entry stakes, prize pots, and timer cutoffs.",
+    desc: "The online platform brings game information together in one place, making it easier to compare available options before selecting.",
   },
   {
     title: "Account Management",
-    desc: "Integrated wallet for quick local deposits, trackable balances, and secure cashouts.",
+    desc: "Your Betwin account provides access to supported gaming and account functions from one place, including transaction functions.",
   },
   {
     title: "Flexible Digital Experience",
-    desc: "Play at your own pace with customizable audio cues and multi-card buy-in settings.",
+    desc: "Online bingo gives you the flexibility to access supported games when they are available instead of depending on venue opening hours.",
   },
 ];
 
@@ -330,13 +330,21 @@ export default function BingoGamesNamibiaPage() {
               </span>
               <h1 className="t-page mt-4">
                 Play Bingo Online{" "}
-                <span className="text-gold-grad text-glow">Namibia</span>
+                <span className="text-gold-grad text-glow">Namibia</span> with
+                Betwin
               </h1>
               <p className="t-lead mt-5 max-w-xl text-white/90">
-                Play Bingo Online Namibia with Betwin. Discover the convenience
-                of digital bingo rooms, fast-paced 75-ball and 90-ball
-                variations, certified fair draws, and seamless real-money gaming
-                across desktop and mobile devices.
+                Looking for a convenient way to enjoy bingo online? Bingo Games
+                Online in Namibia bring the familiar number-matching experience
+                to a digital platform, allowing eligible players to explore
+                available games through a compatible phone, tablet or computer.
+              </p>
+              <p className="t-body mt-3 text-white/80 max-w-xl">
+                Betwin.co.na provides an online gaming environment where players
+                can browse the available bingo options, review game information
+                and choose a suitable game before participating. Start by
+                creating an account or signing in, check individual game rules,
+                and choose your game responsibly.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
@@ -393,27 +401,59 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Namibia</span>
             </h2>
             <p className="t-body mt-4">
-              Online bingo provides a modern way to enjoy the classic numbers
-              game. Instead of visiting a community hall or holding printed
-              paper tickets, eligible players in Namibia can connect through
-              internet-enabled devices.
+              Online bingo combines a familiar game concept with the convenience
+              of digital access. Instead of using a printed ticket at a physical
+              venue, the bingo card or ticket is presented through the online
+              game interface. Numbers are drawn during the round, and matching
+              numbers are identified on the player&apos;s card according to the
+              game&apos;s format.
             </p>
             <p className="t-body mt-3">
-              With automated number dabbing, multi-card play, and synchronized
-              live draws, online bingo combines social excitement with
-              effortless digital convenience.
+              The experience can differ from one bingo game to another. Some
+              games may use different number ranges, card designs or winning
+              patterns, which is why checking individual game information is
+              important before playing.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <span className="chip">
-                <Icon name="check" /> Auto-Dabbing
-              </span>
-              <span className="chip">
-                <Icon name="check" /> Instant Payouts
-              </span>
-              <span className="chip">
-                <Icon name="check" /> Multi-Card Tickets
-              </span>
+            <p className="t-body mt-4 font-semibold text-white">
+              When exploring Bingo Games Online in Namibia, look at:
+            </p>
+            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> The type of
+                bingo game
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Number
+                range
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Card or
+                ticket format
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Winning
+                requirements
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Entry
+                conditions
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Game limits
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Available
+                features
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Applicable
+                account terms
+              </div>
             </div>
+            <p className="t-body mt-4 !text-xs text-white/70">
+              Knowing these details beforehand gives you a clearer understanding
+              of the game you are about to enter.
+            </p>
           </div>
         </div>
       </section>
@@ -428,15 +468,45 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Namibian Players</span>
             </h2>
             <p className="t-body mt-4">
-              Playing bingo online brings all the anticipation of traditional
-              rooms directly to your screen. Certified Random Number Generators
-              ensure that ball callouts are strictly fair and unbiased.
+              Traditional bingo is usually associated with a physical location,
+              printed cards and manually marked numbers. Online bingo moves
+              those elements onto a digital screen.
             </p>
             <p className="t-body mt-3">
-              You never have to worry about missing a called number or checking
-              your card too slowly; the software highlights winning patterns
-              automatically as the draw unfolds.
+              The basic concept remains easy to recognise: you select a game,
+              receive or select the relevant ticket or card, follow the numbers
+              drawn during the round, and check your card against the game&apos;s
+              winning requirement.
             </p>
+            <p className="t-body mt-4 font-semibold text-white">
+              Depending on the game, you may be able to view:
+            </p>
+            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Your bingo
+                card
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Numbers
+                being called
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Game
+                information
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Winning
+                conditions
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Account
+                details
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Available
+                playing options
+              </div>
+            </div>
             <div className="mt-8">
               <Link
                 href={getRouteUrl("register")}
@@ -473,8 +543,8 @@ export default function BingoGamesNamibiaPage() {
               Why Choose <span className="text-gold-grad">Online Bingo?</span>
             </h2>
             <p className="t-lead mt-4">
-              Discover why thousands of players prefer the speed, accessibility,
-              and variety of digital bingo halls.
+              Online bingo appeals to players who enjoy straightforward
+              number-based games but prefer digital access.
             </p>
           </div>
 
@@ -516,31 +586,62 @@ export default function BingoGamesNamibiaPage() {
               How Bingo Works <span className="text-gold-grad">Online</span>
             </h2>
             <p className="t-body mt-4">
-              The foundational concept remains identical to traditional bingo:
-              obtain a card with numbered squares, follow called numbers, and
-              form designated patterns.
+              You do not need extensive experience to understand the basic idea
+              behind online bingo. Once you open a game, the platform presents
+              the relevant card or ticket and the information required to follow
+              the round.
             </p>
-            <p className="t-body mt-3">
-              In the online environment, the software manages the manual work
-              for you. Cards are marked electronically, potential winning
-              patterns are tracked in real time, and returns are credited
-              directly to your player wallet the moment a winning ticket is
-              confirmed.
-            </p>
-            <div className="mt-6 space-y-2.5 text-xs text-white/80">
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Select
-                number of cards per round.
+            <div className="mt-6 space-y-3 text-xs text-white/80">
+              <div>
+                <span className="font-semibold text-white">Select a Game:</span>{" "}
+                Start by browsing the available bingo options and choosing a
+                format that interests you.
               </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Watch
-                animated balls drawn by certified RNG.
+              <div>
+                <span className="font-semibold text-white">
+                  Read the Game Information:
+                </span>{" "}
+                Check the rules, number range, ticket structure and winning
+                requirement.
               </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Instant
-                line and coverall payout verification.
+              <div>
+                <span className="font-semibold text-white">
+                  Enter the Round:
+                </span>{" "}
+                Follow the instructions displayed by the selected game.
+              </div>
+              <div>
+                <span className="font-semibold text-white">
+                  Follow the Draw:
+                </span>{" "}
+                Numbers are generated or drawn according to the rules of that
+                game.
+              </div>
+              <div>
+                <span className="font-semibold text-white">
+                  Check Your Card:
+                </span>{" "}
+                When a number matches one on your card, the online interface may
+                highlight or mark it.
+              </div>
+              <div>
+                <span className="font-semibold text-white">
+                  Watch the Winning Condition:
+                </span>{" "}
+                The objective depends on the selected bingo format.
+              </div>
+              <div>
+                <span className="font-semibold text-white">
+                  Check the Result:
+                </span>{" "}
+                Once the relevant condition is reached, the platform determines
+                the result according to the game&apos;s rules.
               </div>
             </div>
+            <p className="t-body mt-4 !text-xs text-gold">
+              The most important point is simple: do not assume every bingo game
+              follows exactly the same rules.
+            </p>
           </div>
         </div>
       </section>
@@ -555,8 +656,8 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Explore</span>
             </h2>
             <p className="t-lead mt-4">
-              Select your preferred card grid, ball count, and winning structure
-              from our versatile rooms.
+              The bingo experience can change depending on the format being
+              played.
             </p>
           </div>
 
@@ -603,8 +704,9 @@ export default function BingoGamesNamibiaPage() {
             </h2>
             <p className="t-lead mt-4">
               A smartphone can make online bingo accessible without requiring a
-              desktop computer. Enjoy responsive controls, clear audio alerts,
-              and full account tools on any device.
+              desktop computer. If mobile access is supported, you can use a
+              compatible browser or official platform option to explore
+              available bingo games.
             </p>
           </div>
 
@@ -628,6 +730,16 @@ export default function BingoGamesNamibiaPage() {
               </div>
             ))}
           </div>
+
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 glass p-4 rounded-xl border border-white/10 text-xs text-white/75 reveal">
+            <div>
+              For a smoother experience, use a reliable internet connection and
+              an updated compatible browser.
+            </div>
+            <div className="text-gold font-semibold shrink-0">
+              Always use the official Betwin website or official access method.
+            </div>
+          </div>
         </div>
       </section>
 
@@ -641,31 +753,55 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Namibia</span>
             </h2>
             <p className="t-body mt-4">
-              Participating in real-money bingo gives players the opportunity to
-              win real cash returns upon completing winning line or full card
-              combinations.
+              Some players are interested in online bingo where real money is
+              involved. If real-money bingo is available to an eligible account,
+              it should be approached differently from casual entertainment
+              because money is at risk.
             </p>
-            <p className="t-body mt-3 font-semibold text-gold">
-              Before Participating, Understand:
+            <p className="t-body mt-3 font-semibold text-white">
+              Before participating, understand:
             </p>
-            <ul className="mt-3 space-y-2 text-xs text-white/80">
-              <li className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Minimum
-                card purchase costs.
-              </li>
-              <li className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Payout
-                ratios and guaranteed prize splits.
-              </li>
-              <li className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Account
-                verification criteria prior to cashout.
-              </li>
-              <li className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Responsible
-                gaming and personal spending limits.
-              </li>
-            </ul>
+            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> The amount
+                required to enter
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> The
+                game&apos;s rules
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> The winning
+                conditions
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Deposit
+                requirements
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Withdrawal
+                requirements
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Applicable
+                account terms
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" />{" "}
+                Verification requirements
+              </div>
+              <div className="flex items-center gap-2">
+                <Icon name="check" className="text-gold shrink-0" /> Your own
+                spending limit
+              </div>
+            </div>
+            <p className="t-body mt-4 !text-xs text-white/70">
+              There is no guaranteed result in bingo. A previous win does not
+              make another win certain, and a previous loss does not mean that
+              the next round will produce a better outcome. Treat real-money
+              bingo as entertainment rather than a way to generate regular
+              income.
+            </p>
           </div>
 
           <div data-reveal="right" className="reveal">
@@ -696,8 +832,8 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Namibia</span>
             </h2>
             <p className="t-lead mt-4">
-              Getting started is quick and easy. Follow these simple steps to
-              create your account and start playing your favorite bingo games.
+              Getting started begins with creating an eligible Betwin account.
+              Follow these simple steps:
             </p>
           </div>
 
@@ -751,7 +887,7 @@ export default function BingoGamesNamibiaPage() {
             </h2>
             <p className="t-body mt-4">
               Existing players can access their Betwin account through the
-              official login option. Follow these simple steps:
+              official login option. The usual process is:
             </p>
 
             <div className="mt-6 space-y-3">
@@ -773,7 +909,13 @@ export default function BingoGamesNamibiaPage() {
               ))}
             </div>
 
-            <div className="mt-8">
+            <p className="t-body mt-4 !text-xs text-white/70">
+              If you cannot remember your credentials, use the account-recovery
+              options provided by the platform. Never give your password to
+              another person.
+            </p>
+
+            <div className="mt-6">
               <Link
                 href={getRouteUrl("login")}
                 className="btn btn-primary shadow-glow-sm"
@@ -826,7 +968,7 @@ export default function BingoGamesNamibiaPage() {
             </h2>
             <p className="t-lead mt-4">
               Manage your gaming wallet smoothly with verified deposit solutions
-              and rapid cashouts.
+              and transparent cashouts.
             </p>
           </div>
 
@@ -842,24 +984,36 @@ export default function BingoGamesNamibiaPage() {
                 </div>
                 <p className="t-body !text-sm">
                   If you decide to participate in a real-money game, review the
-                  available deposit information before transferring funds.
-                  Always confirm the amount and payment method before completing
-                  a transaction.
+                  available deposit information before transferring funds. Check
+                  the current platform for:
                 </p>
-                <div className="mt-6 space-y-2.5 text-xs text-white/80">
+                <div className="mt-4 space-y-2 text-xs text-white/80">
                   <div className="flex items-center gap-2">
                     <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Supported local Mobile Money and cards.
+                    Supported payment methods
                   </div>
                   <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Instant
-                    wallet crediting upon confirmation.
+                    <Icon name="check" className="text-gold shrink-0" /> Deposit
+                    limits
                   </div>
                   <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Zero
-                    hidden deposit handling surcharges.
+                    <Icon name="check" className="text-gold shrink-0" />{" "}
+                    Transaction requirements
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Icon name="check" className="text-gold shrink-0" />{" "}
+                    Verification conditions
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Icon name="check" className="text-gold shrink-0" /> Any
+                    applicable payment terms
                   </div>
                 </div>
+                <p className="t-body mt-4 !text-xs text-white/70">
+                  Always confirm the amount and payment method before completing
+                  a transaction. Payment options can change, so current
+                  information displayed by the operator takes priority.
+                </p>
               </div>
 
               <div className="reveal" data-reveal="right">
@@ -904,74 +1058,102 @@ export default function BingoGamesNamibiaPage() {
                 </div>
                 <p className="t-body !text-sm">
                   If you receive an eligible balance from your online gaming
-                  activity, understand the withdrawal process before requesting.
-                  Processing times vary by payment method, account verification,
-                  and platform requirements.
+                  activity, you should understand the withdrawal process before
+                  making a deposit. A typical withdrawal process includes:
                 </p>
-                <div className="mt-6 space-y-2.5 text-xs text-white/80">
+                <div className="mt-4 space-y-2 text-xs text-white/80">
                   <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Fast
-                    payouts processed to verified accounts.
+                    <span className="text-gold font-bold">1.</span> Log in to
+                    your account.
                   </div>
                   <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Clear
-                    transaction status tracking in profile.
+                    <span className="text-gold font-bold">2.</span> Open the
+                    withdrawal or cashier section.
                   </div>
                   <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Protected by bank-grade security protocols.
+                    <span className="text-gold font-bold">3.</span> Select the
+                    available withdrawal method.
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-gold font-bold">4.</span> Enter the
+                    withdrawal amount and check details.
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-gold font-bold">5.</span> Submit
+                    request &amp; complete any required verification.
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-gold font-bold">6.</span> Wait for
+                    transaction processing.
                   </div>
                 </div>
+                <p className="t-body mt-4 !text-xs text-white/70">
+                  Withdrawal times depend on the selected payment method, account
+                  verification, transaction checks, and platform requirements.
+                  Make sure your account information is accurate before
+                  requesting a withdrawal.
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── 13. Tips for New Players ── */}
+      {/* ── 13. Tips for New Bingo Players ── */}
       <section className="section section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div data-reveal="left" className="reveal">
             <p className="eyebrow"># Beginner Advice</p>
             <h2 className="t-h2 mt-2">
-              Tips for <span className="text-gold-grad">New Players</span>
+              Tips for <span className="text-gold-grad">New Bingo Players</span>
             </h2>
             <p className="t-body mt-4">
               If you are new to Play Bingo Games Online in Namibia, start by
               understanding the rules rather than immediately focusing on
-              winning. The outcome of a bingo game cannot be guaranteed, so
-              responsible participation is important.
+              winning. Consider these basic practices:
             </p>
-            <div className="mt-6 space-y-3 text-xs text-white/80">
+            <div className="mt-6 space-y-2.5 text-xs text-white/80">
               <div className="flex items-start gap-2.5">
                 <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>
-                  Start with single card tickets until comfortable with game
-                  pacing.
-                </span>
+                <span>Read the complete game instructions.</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>
-                  Set clear spending and session time boundaries before opening
-                  a room.
-                </span>
+                <span>Start with a budget you are comfortable with.</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>
-                  Explore quieter rooms with fewer total participants for varied
-                  dynamics.
-                </span>
+                <span>Understand the ticket price before confirming.</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>
-                  Always verify room terms, ticket costs, and prize allocation
-                  rules.
-                </span>
+                <span>Check the winning pattern.</span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
+                <span>Know how results are displayed.</span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
+                <span>Keep track of your spending.</span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
+                <span>Take regular breaks.</span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
+                <span>Never chase previous losses.</span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
+                <span>Do not treat bingo as a source of guaranteed income.</span>
               </div>
             </div>
+            <p className="t-body mt-4 !text-xs text-white/70">
+              The outcome of a bingo game cannot be guaranteed, so responsible
+              participation is important.
+            </p>
           </div>
 
           <div data-reveal="right" className="reveal">
@@ -1004,7 +1186,8 @@ export default function BingoGamesNamibiaPage() {
               Choosing an online bingo platform is about more than simply
               finding a game. The overall experience also depends on how easily
               you can access the games, understand the information and manage
-              your account.
+              your account. With Betwin, eligible players can explore the
+              available bingo options through an online account.
             </p>
           </div>
 
@@ -1035,7 +1218,9 @@ export default function BingoGamesNamibiaPage() {
             </h2>
             <p className="t-lead mt-4">
               Online bingo and traditional bingo share the same basic idea, but
-              the way players access them is different.
+              the way players access them is different. For people who prefer
+              convenience, Play Bingo Online Namibia provides an alternative to
+              travelling to a physical bingo location.
             </p>
           </div>
 
@@ -1168,9 +1353,20 @@ export default function BingoGamesNamibiaPage() {
               <span className="text-gold-grad">Namibia</span>
             </h2>
             <p className="t-lead mx-auto mt-4 max-w-2xl text-white/80">
-              Step into active rooms, experience automatic dabbing, and enjoy
-              transparent payouts with Betwin. Create your account in minutes
-              and explore the full lineup of online bingo games today.
+              Online bingo gives eligible players a convenient way to access a
+              familiar game through a digital platform. With Bingo Games Online
+              in Namibia, you can explore different bingo formats, compare game
+              conditions and access supported games through a compatible device.
+            </p>
+            <p className="t-body mx-auto mt-3 max-w-xl text-white/75 !text-sm">
+              If you are ready to Play Bingo Online Namibia, visit Betwin.co.na,
+              create or access your account, explore the available bingo section
+              and review the rules before choosing a game. Choose within your
+              budget, understand the conditions and keep your online bingo
+              experience responsible.
+            </p>
+            <p className="font-display text-base font-semibold text-gold mt-4">
+              Explore Bingo Games Online in Namibia with Betwin today.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link

@@ -730,12 +730,12 @@ export default function Lucky6GameNamibiaPage() {
                   <div className="pointer-events-none absolute bottom-1 h-16 w-56 rounded-full bg-crimson/60 blur-xl" />
 
                   <Image
-                    src="/images/lucky6/promo_gift.png"
+                    src="/images/lucky6-new/gift.png"
                     alt="Promotions and gifts"
                     width={320}
                     height={320}
                     priority={false}
-                    className="relative z-10 object-contain drop-shadow-[0_25px_45px_rgba(228,6,59,0.55)] transition-transform duration-700 hover:scale-105"
+                    className="relative z-10 object-contain transition-transform duration-700 hover:scale-105"
                   />
                 </div>
               </div>

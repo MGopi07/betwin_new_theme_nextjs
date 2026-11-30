@@ -795,7 +795,7 @@ export default function SlotGamesNamibiaPage() {
             data-reveal="right"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[430px]">
+            <div className="relative w-full max-w-[340px] sm:max-w-[360px]">
               {/* Multi-layered ambient lighting behind floating mobile phone */}
               <div
                 className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
@@ -814,10 +814,10 @@ export default function SlotGamesNamibiaPage() {
               {/* Unclipped High-End Floating Smartphone Artwork */}
               <Image
                 src="/images/slot/mobile_slots_hero.webp"
-                width={750}
-                height={750}
+                width={560}
+                height={560}
                 loading="lazy"
-                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 560px"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 40vw, 360px"
                 alt="Play 3D slots on mobile phone with Betwin"
                 className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />

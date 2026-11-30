@@ -1,8 +1,57 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { FAQS } from "@/data/faqs";
 import { Icon } from "@/components/ui/Icon";
+
+function renderFaqAnswer(text: string) {
+  // Regex to detect markdown links: [text](url)
+  const parts = [];
+  const regex = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let lastIndex = 0;
+  let match;
+
+  while ((match = regex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.substring(lastIndex, match.index));
+    }
+    const linkText = match[1];
+    const linkUrl = match[2];
+    const isExternal = linkUrl.startsWith("http://") || linkUrl.startsWith("https://");
+
+    if (isExternal) {
+      parts.push(
+        <a
+          key={match.index}
+          href={linkUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-gold font-semibold underline hover:text-gold-light transition-colors"
+        >
+          {linkText}
+        </a>
+      );
+    } else {
+      parts.push(
+        <Link
+          key={match.index}
+          href={linkUrl}
+          className="text-gold font-semibold underline hover:text-gold-light transition-colors"
+        >
+          {linkText}
+        </Link>
+      );
+    }
+    lastIndex = regex.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.substring(lastIndex));
+  }
+
+  return parts;
+}
 
 export function FaqAccordion() {
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({});
@@ -61,7 +110,7 @@ export function FaqAccordion() {
               aria-labelledby={`${item.id}-q`}
             >
               <div>
-                <p className="faq-answer">{item.answer}</p>
+                <p className="faq-answer">{renderFaqAnswer(item.answer)}</p>
               </div>
             </div>
           </div>

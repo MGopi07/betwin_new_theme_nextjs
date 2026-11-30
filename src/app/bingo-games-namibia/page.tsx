@@ -324,7 +324,7 @@ export default function BingoGamesNamibiaPage() {
         <div className="wrap">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
-              <Breadcrumb items={[{ label: "Bingo Games Namibia" }]} />
+              {/* <Breadcrumb items={[{ label: "Bingo Games Namibia" }]} /> */}
               <span className="tag mt-4">
                 <Icon name="circle-dot" /> # Online Bingo Entertainment
               </span>
@@ -379,18 +379,34 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 2. Explore Bingo Games Online in Namibia ── */}
       <section className="section bg-band section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div data-reveal="left" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="left"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[480px]">
+              {/* Multi-layered ambient lighting behind floating bingo artwork */}
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
+
               <Image
                 src="/images/banner/bingo.png"
                 width={500}
                 height={400}
                 loading="lazy"
                 alt="Online bingo entertainment"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+
+              {/* Floating Badge */}
+              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="sparkles" /> Classic &amp; Modern Rooms
-              </span>
+              </div>
             </div>
           </div>
 
@@ -475,8 +491,8 @@ export default function BingoGamesNamibiaPage() {
             <p className="t-body mt-3">
               The basic concept remains easy to recognise: you select a game,
               receive or select the relevant ticket or card, follow the numbers
-              drawn during the round, and check your card against the game&apos;s
-              winning requirement.
+              drawn during the round, and check your card against the
+              game&apos;s winning requirement.
             </p>
             <p className="t-body mt-4 font-semibold text-white">
               Depending on the game, you may be able to view:
@@ -517,18 +533,30 @@ export default function BingoGamesNamibiaPage() {
             </div>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="right"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[480px]">
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/images/bingo/7.png"
                 width={500}
                 height={400}
                 loading="lazy"
                 alt="Digital bingo experience"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="circle-dot" /> Live Callouts
-              </span>
+              </div>
             </div>
           </div>
         </div>
@@ -565,18 +593,30 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 5. How Bingo Works Online ── */}
       <section className="section section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div data-reveal="left" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="left"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[480px]">
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/images/bingo/6.png"
                 width={500}
                 height={400}
                 loading="lazy"
                 alt="How bingo works online"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="sparkles" /> Automated Mechanics
-              </span>
+              </div>
             </div>
           </div>
 
@@ -804,19 +844,30 @@ export default function BingoGamesNamibiaPage() {
             </p>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="right"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[480px]">
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/images/bingo/secure_bingo.jpg"
                 width={500}
                 height={350}
                 loading="lazy"
                 alt="Real money bingo games in Namibia"
-                className="w-full object-cover"
+                className="relative z-10 h-auto w-full rounded-2xl object-cover filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="shield-check" /> Certified Payouts
-              </span>
+              </div>
             </div>
           </div>
         </div>
@@ -863,19 +914,30 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 10. Already Have an Account? Log In ── */}
       <section className="section bg-band section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div data-reveal="left" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="left"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[440px]">
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/images/bingo/login_illustration.jpg"
                 width={500}
                 height={400}
                 loading="lazy"
                 alt="Already have an account? Log in"
-                className="w-full object-cover"
+                className="relative z-10 h-auto w-full rounded-2xl object-cover filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="user-plus" /> Fast Account Access
-              </span>
+              </div>
             </div>
           </div>
 
@@ -1016,36 +1078,58 @@ export default function BingoGamesNamibiaPage() {
                 </p>
               </div>
 
-              <div className="reveal" data-reveal="right">
-                <div className="media-frame">
+              <div
+                className="reveal flex items-center justify-center"
+                data-reveal="right"
+              >
+                <div className="relative w-full max-w-[440px]">
+                  <div
+                    className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                    aria-hidden="true"
+                  />
                   <Image
                     src="/images/bingo/deposit.png"
                     alt="Deposits for Online Bingo"
                     width={480}
                     height={360}
-                    className="w-full object-contain"
+                    className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
                   />
-                  <span className="tag">
+                  <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                     <Icon name="wallet" /> Instant Deposit
-                  </span>
+                  </div>
                 </div>
               </div>
             </div>
 
             {/* Withdrawals Row */}
             <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div className="reveal order-2 lg:order-1" data-reveal="left">
-                <div className="media-frame">
+              <div
+                className="reveal order-2 lg:order-1 flex items-center justify-center"
+                data-reveal="left"
+              >
+                <div className="relative w-full max-w-[440px]">
+                  <div
+                    className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                    aria-hidden="true"
+                  />
                   <Image
                     src="/images/bingo/withdraw.png"
                     alt="How to Withdraw Bingo Winnings"
                     width={480}
                     height={360}
-                    className="w-full object-contain"
+                    className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
                   />
-                  <span className="tag">
+                  <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                     <Icon name="arrow-right" /> Secure Cashouts
-                  </span>
+                  </div>
                 </div>
               </div>
 
@@ -1088,10 +1172,10 @@ export default function BingoGamesNamibiaPage() {
                   </div>
                 </div>
                 <p className="t-body mt-4 !text-xs text-white/70">
-                  Withdrawal times depend on the selected payment method, account
-                  verification, transaction checks, and platform requirements.
-                  Make sure your account information is accurate before
-                  requesting a withdrawal.
+                  Withdrawal times depend on the selected payment method,
+                  account verification, transaction checks, and platform
+                  requirements. Make sure your account information is accurate
+                  before requesting a withdrawal.
                 </p>
               </div>
             </div>
@@ -1147,7 +1231,9 @@ export default function BingoGamesNamibiaPage() {
               </div>
               <div className="flex items-start gap-2.5">
                 <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Do not treat bingo as a source of guaranteed income.</span>
+                <span>
+                  Do not treat bingo as a source of guaranteed income.
+                </span>
               </div>
             </div>
             <p className="t-body mt-4 !text-xs text-white/70">
@@ -1156,18 +1242,30 @@ export default function BingoGamesNamibiaPage() {
             </p>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <div className="media-frame">
+          <div
+            data-reveal="right"
+            className="reveal flex items-center justify-center"
+          >
+            <div className="relative w-full max-w-[480px]">
+              <div
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                aria-hidden="true"
+              />
               <Image
                 src="/images/bingo/5.png"
                 width={500}
                 height={400}
                 loading="lazy"
                 alt="Bingo beginner tips"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <span className="tag">
+              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
                 <Icon name="sparkles" /> Smart Play
-              </span>
+              </div>
             </div>
           </div>
         </div>
@@ -1249,55 +1347,6 @@ export default function BingoGamesNamibiaPage() {
                 ))}
               </tbody>
             </table>
-          </div>
-        </div>
-      </section>
-
-      {/* ── 16. Customer Support ── */}
-      <section className="section bg-band section-deferred">
-        <div className="wrap">
-          <div className="glass p-8 sm:p-12 reveal border-gold/30">
-            <div className="grid items-center gap-8 lg:grid-cols-12">
-              <div className="lg:col-span-7">
-                <span className="tag">
-                  <Icon name="headset" /> # We Are Here To Help
-                </span>
-                <h2 className="t-h2 mt-3">
-                  Betwin{" "}
-                  <span className="text-gold-grad">Customer Support</span>
-                </h2>
-                <p className="t-body mt-4 !text-base">
-                  Do you have questions about online bingo rules, ticket
-                  pricing, account verification, or payment transfers? Our
-                  support team is ready to guide you around the clock.
-                </p>
-                <div className="mt-6 flex flex-wrap gap-4">
-                  <Link
-                    href={"/contact"}
-                    className="btn btn-primary shadow-glow-sm"
-                  >
-                    <Icon name="headset" /> Contact Support Team
-                  </Link>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 flex justify-center">
-                <div className="p-6 rounded-2xl border border-white/10 bg-white/5 space-y-3 text-xs text-white/80 w-full max-w-sm">
-                  <div className="flex items-center gap-3">
-                    <Icon name="check" className="text-gold" />
-                    <span>24/7 Dedicated Assistance</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Icon name="check" className="text-gold" />
-                    <span>Fast Ticket &amp; Room Query Resolution</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Icon name="check" className="text-gold" />
-                    <span>Account Verification Help</span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>

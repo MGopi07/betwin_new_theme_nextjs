@@ -100,13 +100,13 @@ export default function AboutPage() {
                 aria-hidden="true"
               />
               <Image
-                src="/images/about/who_we_are_platform_transparent.webp"
+                src="/images/new/about.png"
                 width={850}
                 height={730}
                 loading="lazy"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 680px"
                 alt="Betwin online gaming platform showcasing slots, Aviator, bingo and mobile casino access"
-                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700"
               />
             </div>
           </div>

@@ -146,38 +146,44 @@ const regCards = [
 ];
 
 const bonusPoints = [
-  "Eligibility requirements.",
-  "Minimum qualifying deposits.",
-  "Bonus amounts and applicable limits.",
-  "Wagering requirements, where applicable.",
-  "Promotion validity periods.",
-  "Withdrawal restrictions and other conditions.",
+  { text: "Eligibility requirements.", icon: "user-plus" as IconName },
+  { text: "Minimum qualifying deposits.", icon: "wallet" as IconName },
+  { text: "Bonus amounts and applicable limits.", icon: "gift" as IconName },
+  {
+    text: "Wagering requirements, where applicable.",
+    icon: "sparkles" as IconName,
+  },
+  { text: "Promotion validity periods.", icon: "compass" as IconName },
+  {
+    text: "Withdrawal restrictions and other conditions.",
+    icon: "shield-check" as IconName,
+  },
 ];
 
 const moreGames = [
   {
-    title: "Aviator Game",
-    desc: "Aviator is a crash-style game featuring a rising multiplier and a cash-out decision during each round. Learn how the game works and review its rules before participating.",
-    img: "/images/lucky6/aviator_3d.png",
-    href: "/games#crash-games",
-  },
-  {
-    title: "Online Slots",
+    title: "SLOTS",
     desc: "Explore different slot games with individual themes, symbols and gameplay features. Each game has its own rules and payout structure.",
     img: "/images/lucky6/slots_3d.png",
     href: "/slot-games-namibia",
   },
   {
-    title: "Online Bingo",
+    title: "BINGO",
     desc: "Bingo features a number-matching format in which players follow the numbers called during a game. Explore the available bingo games and understand their instructions.",
     img: "/images/lucky6/bingo_3d.png",
     href: "/bingo-games-namibia",
   },
   {
-    title: "Blackjack",
+    title: "BLACKJACK",
     desc: "Blackjack is a card-based casino game with its own rules and gameplay format. Learn about card values, game objectives and applicable conditions.",
     img: "/images/lucky6/blackjack_3d.png",
     href: "/games#table-games",
+  },
+  {
+    title: "AVIATOR",
+    desc: "Aviator is a crash-style game featuring a rising multiplier and a cash-out decision during each round. Learn how the game works and review its rules before participating.",
+    img: "/images/lucky6/aviator_3d.png",
+    href: "/games#crash-games",
   },
 ];
 
@@ -321,15 +327,15 @@ export default function Lucky6GameNamibiaPage() {
                 <Icon name="zap" className="text-sm" /> Live Number Draws
               </div>
 
-              <div className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.06] to-black/60 shadow-2xl backdrop-blur-sm">
+              <div className="overflow-hidden ">
                 <Image
-                  src="/images/lucky6/lucky6_luxury_showcase.png"
+                  src="/images/new/lucky.png"
                   width={1376}
                   height={768}
                   unoptimized
                   loading="lazy"
                   alt="Lucky 6 numbers and draw experience"
-                  className="h-auto w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                  className="h-auto w-full object-cover transition-transform duration-700"
                 />
               </div>
 
@@ -357,75 +363,77 @@ export default function Lucky6GameNamibiaPage() {
               Here are some aspects to understand when exploring Lucky 6:
             </p>
 
-            <div className="mt-5 space-y-3">
-              <div className="group relative flex items-start gap-3.5 rounded-2xl border border-white/10 bg-gradient-to-r from-white/[0.04] to-transparent p-3.5 transition-all duration-300 hover:border-crimson/40 hover:bg-white/[0.07] hover:shadow-lg hover:shadow-crimson/5">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/20 to-gold/10 border border-crimson/30 text-crimson group-hover:scale-105 group-hover:border-crimson/60 group-hover:text-gold transition-all duration-300">
-                  <Icon name="gamepad-2" className="text-base" />
+            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              <div className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.02] to-transparent p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-crimson/50 hover:shadow-lg hover:shadow-crimson/10">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/15 border border-crimson/30 text-crimson group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300">
+                    <Icon name="gamepad-2" className="text-lg" />
+                  </div>
+                  <h4 className="font-display text-sm font-bold text-white group-hover:text-gold transition-colors">
+                    Number-Based Gameplay
+                  </h4>
                 </div>
-                <div className="flex-1 min-w-0">
-                  <span className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
-                    Number-Based Gameplay:
-                  </span>{" "}
-                  <span className="text-xs text-white/75 leading-relaxed">
-                    Learn about the numbers and selections used in the game.
-                  </span>
-                </div>
+                <p className="mt-2.5 text-xs text-white/70 leading-relaxed">
+                  Learn about the numbers and selections used in the game.
+                </p>
               </div>
 
-              <div className="group relative flex items-start gap-3.5 rounded-2xl border border-white/10 bg-gradient-to-r from-white/[0.04] to-transparent p-3.5 transition-all duration-300 hover:border-crimson/40 hover:bg-white/[0.07] hover:shadow-lg hover:shadow-crimson/5">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/20 to-gold/10 border border-crimson/30 text-crimson group-hover:scale-105 group-hover:border-crimson/60 group-hover:text-gold transition-all duration-300">
-                  <Icon name="sparkles" className="text-base" />
+              <div className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.02] to-transparent p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-crimson/50 hover:shadow-lg hover:shadow-crimson/10">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/15 border border-crimson/30 text-crimson group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300">
+                    <Icon name="sparkles" className="text-lg" />
+                  </div>
+                  <h4 className="font-display text-sm font-bold text-white group-hover:text-gold transition-colors">
+                    Game Colours
+                  </h4>
                 </div>
-                <div className="flex-1 min-w-0">
-                  <span className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
-                    Game Colours:
-                  </span>{" "}
-                  <span className="text-xs text-white/75 leading-relaxed">
-                    Understand the colours displayed in the game and their meanings.
-                  </span>
-                </div>
+                <p className="mt-2.5 text-xs text-white/70 leading-relaxed">
+                  Understand the colours displayed in the game and their
+                  meanings.
+                </p>
               </div>
 
-              <div className="group relative flex items-start gap-3.5 rounded-2xl border border-white/10 bg-gradient-to-r from-white/[0.04] to-transparent p-3.5 transition-all duration-300 hover:border-crimson/40 hover:bg-white/[0.07] hover:shadow-lg hover:shadow-crimson/5">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/20 to-gold/10 border border-crimson/30 text-crimson group-hover:scale-105 group-hover:border-crimson/60 group-hover:text-gold transition-all duration-300">
-                  <Icon name="wallet" className="text-base" />
+              <div className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.02] to-transparent p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-crimson/50 hover:shadow-lg hover:shadow-crimson/10">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/15 border border-crimson/30 text-crimson group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300">
+                    <Icon name="wallet" className="text-lg" />
+                  </div>
+                  <h4 className="font-display text-sm font-bold text-white group-hover:text-gold transition-colors">
+                    Betting Options
+                  </h4>
                 </div>
-                <div className="flex-1 min-w-0">
-                  <span className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
-                    Betting Options:
-                  </span>{" "}
-                  <span className="text-xs text-white/75 leading-relaxed">
-                    Explore the available selections and applicable betting conditions.
-                  </span>
-                </div>
+                <p className="mt-2.5 text-xs text-white/70 leading-relaxed">
+                  Explore the available selections and applicable betting
+                  conditions.
+                </p>
               </div>
 
-              <div className="group relative flex items-start gap-3.5 rounded-2xl border border-white/10 bg-gradient-to-r from-white/[0.04] to-transparent p-3.5 transition-all duration-300 hover:border-crimson/40 hover:bg-white/[0.07] hover:shadow-lg hover:shadow-crimson/5">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/20 to-gold/10 border border-crimson/30 text-crimson group-hover:scale-105 group-hover:border-crimson/60 group-hover:text-gold transition-all duration-300">
-                  <Icon name="trophy" className="text-base" />
+              <div className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.02] to-transparent p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-crimson/50 hover:shadow-lg hover:shadow-crimson/10">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/15 border border-crimson/30 text-crimson group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300">
+                    <Icon name="trophy" className="text-lg" />
+                  </div>
+                  <h4 className="font-display text-sm font-bold text-white group-hover:text-gold transition-colors">
+                    Game Results
+                  </h4>
                 </div>
-                <div className="flex-1 min-w-0">
-                  <span className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
-                    Game Results:
-                  </span>{" "}
-                  <span className="text-xs text-white/75 leading-relaxed">
-                    Follow the results and understand how outcomes are displayed.
-                  </span>
-                </div>
+                <p className="mt-2.5 text-xs text-white/70 leading-relaxed">
+                  Follow the results and understand how outcomes are displayed.
+                </p>
               </div>
 
-              <div className="group relative flex items-start gap-3.5 rounded-2xl border border-white/10 bg-gradient-to-r from-white/[0.04] to-transparent p-3.5 transition-all duration-300 hover:border-crimson/40 hover:bg-white/[0.07] hover:shadow-lg hover:shadow-crimson/5">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/20 to-gold/10 border border-crimson/30 text-crimson group-hover:scale-105 group-hover:border-crimson/60 group-hover:text-gold transition-all duration-300">
-                  <Icon name="shield-check" className="text-base" />
+              <div className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.02] to-transparent p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-crimson/50 hover:shadow-lg hover:shadow-crimson/10 sm:col-span-2">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/15 border border-crimson/30 text-crimson group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300">
+                    <Icon name="shield-check" className="text-lg" />
+                  </div>
+                  <h4 className="font-display text-sm font-bold text-white group-hover:text-gold transition-colors">
+                    Game Instructions
+                  </h4>
                 </div>
-                <div className="flex-1 min-w-0">
-                  <span className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
-                    Game Instructions:
-                  </span>{" "}
-                  <span className="text-xs text-white/75 leading-relaxed">
-                    Review the official rules before participating.
-                  </span>
-                </div>
+                <p className="mt-2.5 text-xs text-white/70 leading-relaxed">
+                  Review the official rules before participating.
+                </p>
               </div>
             </div>
 
@@ -461,38 +469,36 @@ export default function Lucky6GameNamibiaPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {howToSteps.map((item, idx) => (
-              <div
+              <article
                 key={idx}
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.05] via-white/[0.02] to-transparent p-5 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-crimson/50 hover:shadow-xl hover:shadow-crimson/10 flex flex-col justify-between"
+                className="feature group reveal flex flex-col"
+                data-spotlight
               >
-                {/* Glowing top line accent on hover */}
-                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                
-                {/* Subtle watermark step number behind */}
-                <div className="pointer-events-none absolute -bottom-3 -right-2 select-none font-display text-6xl font-black text-white/[0.03] transition-colors duration-300 group-hover:text-crimson/[0.07]">
+                {/* Outlined Watermark Number */}
+                <span className="feature-num" aria-hidden="true">
                   {item.step}
-                </div>
+                </span>
 
-                <div>
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-crimson/30 bg-crimson/10 px-2.5 py-1 font-display text-[11px] font-bold tracking-wider text-crimson group-hover:border-gold/40 group-hover:bg-gold/10 group-hover:text-gold transition-colors duration-300">
-                      STEP {item.step}
-                    </span>
-                    <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/[0.04] border border-white/10 text-white/60 group-hover:border-crimson/40 group-hover:bg-crimson/20 group-hover:text-white transition-all duration-300">
-                      <Icon name={item.icon} className="text-sm" />
-                    </div>
-                  </div>
+                {/* Glowing 3D Red Gradient Icon Square */}
+                <span className="feature-icon">
+                  <Icon name={item.icon} />
+                </span>
 
-                  <h4 className="font-display text-sm font-bold text-white mt-4 group-hover:text-gold transition-colors duration-300">
-                    {item.title}
-                  </h4>
-                  <p className="mt-2 text-xs text-white/70 leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-              </div>
+                {/* Step Tag */}
+                <span className="feature-tag">STEP {item.step}</span>
+
+                {/* Title */}
+                <h3 className="t-h3 mt-3 text-white group-hover:text-gold transition-colors duration-300">
+                  {item.title}
+                </h3>
+
+                {/* Body description */}
+                <p className="t-body mt-2 flex-1 !text-sm leading-relaxed text-white/75">
+                  {item.desc}
+                </p>
+              </article>
             ))}
           </div>
         </div>
@@ -514,25 +520,28 @@ export default function Lucky6GameNamibiaPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2">
             {guideCards.map((card, idx) => (
               <div
                 key={idx}
-                className="glass group overflow-hidden rounded-2xl border border-white/10 p-4 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1 reveal flex flex-col justify-between"
+                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_16px_36px_-8px_rgba(228,6,59,0.25)] flex flex-col md:flex-row items-center gap-6"
               >
-                <div>
-                  <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-crimson-deep/60">
-                    <Image
-                      src={card.img}
-                      alt={card.title}
-                      fill
-                      className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
-                  <h3 className="font-display text-sm font-semibold text-white mt-4">
+                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+                <div className="relative aspect-square w-full md:w-56 lg:w-64 shrink-0 overflow-hidden flex items-center justify-center p-2">
+                  <Image
+                    src={card.img}
+                    alt={card.title}
+                    fill
+                    className="object-contain p-1 transition-transform duration-500 group-hover:scale-110 drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)]"
+                  />
+                </div>
+
+                <div className="flex-1 min-w-0">
+                  <h3 className="font-display text-lg font-bold text-white group-hover:text-gold transition-colors duration-300">
                     {card.title}
                   </h3>
-                  <p className="mt-2 text-xs text-white/70 leading-relaxed">
+                  <p className="mt-2.5 text-xs text-white/75 leading-relaxed">
                     {card.desc}
                   </p>
                 </div>
@@ -545,8 +554,9 @@ export default function Lucky6GameNamibiaPage() {
       {/* ── 5. Lucky 6 Game Rules, Numbers and Winning Combinations ── */}
       <section id="rules" className="section section-deferred">
         <div className="wrap">
-          <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-            <div className="lg:col-span-5 reveal" data-reveal="left">
+          {/* Top Row: Left side content & Right side image */}
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-7 reveal" data-reveal="left">
               <span className="tag">
                 <Icon name="shield-check" /> # Game Rules &amp; Odds
               </span>
@@ -554,53 +564,67 @@ export default function Lucky6GameNamibiaPage() {
                 Lucky 6 Game Rules, Numbers and{" "}
                 <span className="text-gold-grad">Winning Combinations</span>
               </h2>
-              <p className="t-body mt-4 leading-relaxed">
+              <p className="t-body mt-4 leading-relaxed text-white/80">
                 Before playing Lucky 6, it is important to understand the rules
                 and conditions that determine how the game operates.
               </p>
-              <p className="t-body mt-3 leading-relaxed">
+              <p className="t-body mt-3 leading-relaxed text-white/80">
                 The game rules explain how number selections work, which betting
                 options are available and how outcomes are determined. They also
                 provide information about applicable odds, payout conditions and
                 other game requirements.
               </p>
+            </div>
 
-              <div className=" mt-8">
+            <div
+              className="lg:col-span-5 reveal flex items-center justify-center"
+              data-reveal="right"
+            >
+              <div className="relative w-full max-w-[420px]">
+                <div className="pointer-events-none absolute -inset-4 rounded-full bg-crimson/20 blur-3xl" />
                 <Image
                   src="/images/lucky6/rules_lucky6_banner.png"
                   width={480}
                   height={320}
                   loading="lazy"
                   alt="Lucky 6 rules and numbers"
+                  className="relative z-10 w-full object-contain drop-shadow-[0_15px_30px_rgba(228,6,59,0.25)] transition-transform duration-500 hover:scale-105"
                 />
               </div>
             </div>
+          </div>
 
-            <div className="lg:col-span-7 reveal" data-reveal="right">
-              <p className="eyebrow text-gold">
-                Consider the following points when reviewing the rules:
-              </p>
-              <div className="mt-6 grid gap-3.5 sm:grid-cols-2">
-                {rulesPoints.map((point, idx) => (
-                  <div
-                    key={idx}
-                    className="glass p-4 rounded-xl flex items-start gap-3 border border-white/10"
-                  >
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/15 font-display text-xs font-bold text-gold">
-                      0{idx + 1}
-                    </span>
-                    <p className="text-xs text-white/85 leading-normal mt-0.5">
-                      {point}
-                    </p>
-                  </div>
-                ))}
+          {/* Bottom Section: Consider the following points when reviewing the rules */}
+          <div className="mt-14 reveal">
+            <p className="eyebrow text-gold font-bold tracking-wider text-center sm:text-left">
+              # Consider the following points when reviewing the rules:
+            </p>
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {rulesPoints.map((point, idx) => (
+                <div
+                  key={idx}
+                  className="group relative flex items-center gap-4 rounded-2xl border border-white/10 bg-gradient-to-r from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-crimson/60 hover:shadow-[0_10px_25px_-5px_rgba(228,6,59,0.25)]"
+                >
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/30 to-crimson/10 border border-crimson/40 font-display text-sm font-bold text-white shadow-sm group-hover:scale-110 group-hover:bg-crimson group-hover:border-gold/40 transition-all duration-300">
+                    0{idx + 1}
+                  </span>
+                  <p className="text-sm font-medium text-white/85 leading-relaxed group-hover:text-gold transition-colors duration-300">
+                    {point}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-6 rounded-2xl border border-crimson/40 bg-gradient-to-r from-crimson/20 via-crimson/10 to-transparent p-5 text-sm text-white/90 shadow-lg flex items-center gap-4 backdrop-blur-sm">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-crimson/25 border border-crimson/40 text-crimson">
+                <Icon name="shield-check" className="text-xl" />
               </div>
-
-              <div className="mt-6 rounded-2xl border border-gold/30 bg-crimson-deep/40 p-4 text-xs text-white/85">
+              <span className="leading-relaxed">
                 Every selection has to be evaluated according to the official
                 game rules. No number, colour or betting method can guarantee a
                 winning result.
-              </div>
+              </span>
             </div>
           </div>
         </div>
@@ -626,22 +650,24 @@ export default function Lucky6GameNamibiaPage() {
             {regCards.map((c, idx) => (
               <div
                 key={idx}
-                className="glass group overflow-hidden rounded-2xl border border-white/10 p-4 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1 reveal"
+                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_12px_32px_-8px_rgba(228,6,59,0.25)]"
               >
-                <div className="relative h-44 w-full overflow-hidden rounded-xl bg-crimson-deep/60">
+                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+                <div className="relative h-48 w-full overflow-hidden rounded-xl bg-gradient-to-b from-white/[0.04] to-black/60 border border-white/5">
                   <Image
                     src={c.img}
                     alt={c.title}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-md bg-gold/90 px-2 py-0.5 font-display text-[11px] font-bold text-black">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full border border-crimson/40 bg-crimson/90 px-3 py-1 font-display text-[11px] font-bold text-white shadow-lg backdrop-blur-sm">
                     {c.step}
                   </span>
                 </div>
                 <div className="mt-4">
-                  <h3 className="font-display text-sm font-semibold text-white">
+                  <h3 className="font-display text-base font-bold text-white group-hover:text-gold transition-colors duration-300">
                     {c.title}
                   </h3>
                   <p className="mt-2 text-xs text-white/70 leading-relaxed">
@@ -662,62 +688,93 @@ export default function Lucky6GameNamibiaPage() {
       {/* ── 7. Bonuses and Promotions ── */}
       <section className="section section-deferred">
         <div className="wrap">
-          <div className="glass p-8 sm:p-12 reveal border-gold/30">
-            <div className="grid items-center gap-8 lg:grid-cols-12">
-              <div className="lg:col-span-8">
-                <span className="tag">
-                  <Icon name="sparkles" /> # Player Rewards
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#0f0f14] p-8 sm:p-12 lg:p-14 shadow-2xl backdrop-blur-md">
+            {/* Ambient backlight */}
+            <div className="pointer-events-none absolute left-1/3 top-1/2 -translate-y-1/2 h-72 w-72 rounded-full bg-crimson/20 blur-3xl" />
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson/80 to-transparent" />
+
+            <div className="relative z-10 grid items-center gap-8 lg:grid-cols-12">
+              {/* Left Column: Heading & Description */}
+              <div className="lg:col-span-4">
+                <span className="inline-flex items-center gap-2 rounded-full border border-crimson/40 bg-crimson/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-crimson">
+                  <Icon name="gift" className="text-sm" /> PROMOTIONAL OFFERS
                 </span>
-                <h2 className="t-h2 mt-3">
-                  Bonuses and <span className="text-gold-grad">Promotions</span>
+
+                <h2 className="font-display text-3xl sm:text-4xl font-black uppercase tracking-tight text-white mt-5">
+                  BONUSES AND <span className="text-crimson">PROMOTIONS</span>
                 </h2>
-                <p className="t-body mt-4 text-sm sm:text-base leading-relaxed text-white/85">
+
+                <p className="mt-4 text-xs sm:text-sm text-white/70 leading-relaxed">
                   Betwin may feature promotional offers for eligible users,
                   subject to availability and applicable terms and conditions.
-                </p>
-                <p className="t-body mt-2 text-sm sm:text-base leading-relaxed text-white/85">
                   Before participating in any promotion, check the offer details
-                  carefully. Important information may include:
+                  carefully.
                 </p>
 
-                <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {bonusPoints.map((point, idx) => (
-                    <div
-                      key={idx}
-                      className="flex items-center gap-2 rounded-xl border border-white/5 bg-white/[0.02] p-2.5 text-xs text-white/80"
-                    >
-                      <Icon name="check" className="text-gold shrink-0" />
-                      <span>{point}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <p className="mt-4 text-xs text-muted">
-                  Promotional offers should always be presented according to
-                  their actual availability and published terms.
-                </p>
-
-                <div className="mt-6 flex flex-wrap gap-4">
+                <div className="mt-8 flex flex-wrap gap-3">
                   <Link
                     href={getRouteUrl("register")}
-                    className="btn btn-primary shadow-glow-sm"
+                    className="btn btn-primary shadow-glow-sm text-xs"
                   >
                     <Icon name="arrow-right" /> Check Current Offers
                   </Link>
-                  <Link href={"/contact"} className="btn btn-secondary">
+                  <Link href={"/contact"} className="btn btn-secondary text-xs">
                     <Icon name="headset" /> Contact Support
                   </Link>
                 </div>
               </div>
 
-              <div className="lg:col-span-4 flex justify-center">
-                <div className="relative h-48 w-48">
+              {/* Center Column: 3D Gift on Glowing Pedestal */}
+              <div className="lg:col-span-3 flex justify-center items-center py-4 lg:py-0">
+                <div className="relative flex items-center justify-center w-full max-w-[280px] aspect-square">
+                  <div className="pointer-events-none absolute inset-4 rounded-full bg-crimson/30 blur-2xl animate-pulse" />
+                  <div className="pointer-events-none absolute bottom-2 h-16 w-52 rounded-full bg-crimson/50 blur-xl" />
+
                   <Image
                     src="/images/lucky6/promo_gift.png"
                     alt="Promotions and gifts"
-                    fill
-                    className="object-contain drop-shadow-2xl"
+                    width={320}
+                    height={320}
+                    priority={false}
+                    className="relative z-10 object-contain drop-shadow-[0_20px_40px_rgba(228,6,59,0.5)] transition-transform duration-700 hover:scale-105"
                   />
+                </div>
+              </div>
+
+              {/* Right Column: 3x2 Grid with Red Glowing Squares + Text */}
+              <div className="lg:col-span-5 flex flex-col justify-center">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="h-4 w-1 rounded-full bg-crimson" />
+                  <p className="font-display text-xs font-bold uppercase tracking-wider text-white">
+                    IMPORTANT INFORMATION MAY{" "}
+                    <span className="text-crimson">INCLUDE:</span>
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  {bonusPoints.map((point, idx) => (
+                    <div
+                      key={idx}
+                      className="group flex flex-col items-center text-center justify-center rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-all duration-300 hover:border-crimson/50 hover:bg-white/[0.06] hover:shadow-lg hover:shadow-crimson/10"
+                    >
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/30 to-crimson/10 border border-crimson/40 text-crimson shadow-[0_0_15px_rgba(228,6,59,0.25)] group-hover:scale-110 group-hover:bg-crimson group-hover:text-white transition-all duration-300 mb-3">
+                        <Icon name={point.icon} className="text-base" />
+                      </div>
+                      <span className="text-[11px] font-medium text-white/80 group-hover:text-white transition-colors leading-tight">
+                        {point.text}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-4 flex items-start gap-2 text-[11px] text-white/60">
+                  <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-crimson/20 text-crimson font-bold text-[10px]">
+                    !
+                  </span>
+                  <span>
+                    Promotional offers should always be presented according to
+                    their actual availability and published terms.
+                  </span>
                 </div>
               </div>
             </div>
@@ -742,126 +799,202 @@ export default function Lucky6GameNamibiaPage() {
             </p>
           </div>
 
-          <div className="mt-12 space-y-12">
-            {/* Deposits Row */}
-            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div className="reveal" data-reveal="left">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 text-gold">
-                    <Icon name="wallet" />
+          <div className="mt-14 grid gap-8 lg:grid-cols-2">
+            {/* Card 1: Deposits and Payment Options */}
+            <div className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-[#181922] via-[#121319] to-[#0c0d12] p-8 sm:p-10 shadow-2xl backdrop-blur-md transition-all duration-300 hover:border-crimson/50 hover:shadow-[0_20px_50px_-10px_rgba(228,6,59,0.25)]">
+              {/* Top ambient highlight */}
+              <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-60 group-hover:opacity-100 transition-opacity" />
+              <div className="pointer-events-none absolute -right-12 -top-12 h-64 w-64 rounded-full bg-crimson/15 blur-3xl" />
+
+              <div>
+                {/* Header with 3D glowing badge */}
+                <div className="flex items-center gap-4">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#FF2E5D] via-[#E4063B] to-[#9E0022] border border-white/20 text-white shadow-[0_12px_28px_-8px_rgba(228,6,59,0.7)] group-hover:scale-105 transition-transform duration-300">
+                    <Icon name="wallet" className="text-2xl drop-shadow-md" />
                   </div>
-                  <h3 className="t-h3">Deposits and Payment Options</h3>
+                  <div>
+                    <span className="font-display text-xs font-bold uppercase tracking-wider text-crimson">
+                      FAST &amp; SECURE
+                    </span>
+                    <h3 className="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">
+                      Deposits and Payment Options
+                    </h3>
+                  </div>
                 </div>
-                <p className="t-body !text-sm text-white/80">
+
+                <p className="mt-5 text-sm text-white/75 leading-relaxed">
                   Before making a deposit, check the supported payment methods
                   and transaction requirements displayed on Betwin.
                 </p>
-                <p className="mt-4 font-display text-xs font-semibold uppercase tracking-wider text-white">
-                  Important details to review include:
-                </p>
-                <ul className="mt-3 space-y-2 text-xs text-white/80">
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Available deposit methods.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Minimum
-                    and maximum deposit limits.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Payment
-                    processing conditions.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Account
-                    requirements.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Applicable transaction fees, if any.
-                  </li>
-                </ul>
-                <div className="mt-6 rounded-xl border border-white/10 bg-white/5 p-3.5 text-xs text-white/80">
-                  Always confirm that a payment has been successfully processed
-                  before using your account balance.
-                </div>
-              </div>
 
-              <div className="reveal" data-reveal="right">
-                <div className="">
+                {/* 3D Showcase Image */}
+                <div className="relative my-7 aspect-[16/10] w-full overflow-hidden rounded-2xl bg-gradient-to-b from-white/[0.03] to-black/60 border border-white/5 flex items-center justify-center p-4">
+                  <div className="pointer-events-none absolute inset-4 rounded-full bg-crimson/20 blur-2xl" />
                   <Image
                     src="/images/lucky6/deposit.png"
                     alt="Deposits and Payment Options"
-                    width={480}
-                    height={360}
-                    className="w-full object-contain"
+                    fill
+                    className="object-contain p-2 transition-transform duration-500 group-hover:scale-105 drop-shadow-[0_15px_30px_rgba(0,0,0,0.8)]"
                   />
-                  <span className="tag">
-                    <Icon name="wallet" /> Instant Top-Up
-                  </span>
+                  <div className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full border border-crimson/40 bg-royal/90 px-3 py-1 text-xs font-semibold text-white shadow-xl backdrop-blur-md">
+                    <Icon name="wallet" className="text-crimson" /> Instant Top-Up
+                  </div>
                 </div>
+
+                {/* Checklist Section */}
+                <div className="space-y-2.5">
+                  <p className="font-display text-xs font-bold uppercase tracking-wider text-gold">
+                    Important details to review include:
+                  </p>
+                  
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 text-crimson">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Available deposit methods.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 text-crimson">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Minimum and maximum deposit limits.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 text-crimson">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Payment processing conditions.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 text-crimson">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Account requirements.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 text-crimson">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Applicable transaction fees, if any.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Bottom Note */}
+              <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-xs text-white/80 flex items-center gap-3">
+                <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-crimson/20 text-crimson font-bold text-xs">
+                  ✓
+                </span>
+                <span>
+                  Always confirm that a payment has been successfully processed
+                  before using your account balance.
+                </span>
               </div>
             </div>
 
-            {/* Withdrawals Row */}
-            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div className="reveal order-2 lg:order-1" data-reveal="left">
-                <div className="">
-                  <Image
-                    src="/images/lucky6/withdraw.png"
-                    alt="Withdrawals and Account Payments"
-                    width={480}
-                    height={360}
-                    className="w-full object-contain"
-                  />
-                  <span className="tag">
-                    <Icon name="arrow-right" /> Rapid Cashouts
-                  </span>
-                </div>
-              </div>
+            {/* Card 2: Withdrawals and Account Payments */}
+            <div className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-[#181922] via-[#121319] to-[#0c0d12] p-8 sm:p-10 shadow-2xl backdrop-blur-md transition-all duration-300 hover:border-gold/50 hover:shadow-[0_20px_50px_-10px_rgba(212,175,55,0.2)]">
+              {/* Top ambient highlight */}
+              <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-gold to-transparent opacity-60 group-hover:opacity-100 transition-opacity" />
+              <div className="pointer-events-none absolute -left-12 -top-12 h-64 w-64 rounded-full bg-gold/15 blur-3xl" />
 
-              <div className="reveal order-1 lg:order-2" data-reveal="right">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 text-gold">
-                    <Icon name="arrow-right" />
+              <div>
+                {/* Header with 3D glowing badge */}
+                <div className="flex items-center gap-4">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#E5C07B] via-[#C9A96E] to-[#997A44] border border-white/20 text-black shadow-[0_12px_28px_-8px_rgba(212,175,55,0.7)] group-hover:scale-105 transition-transform duration-300">
+                    <Icon name="arrow-right" className="text-2xl drop-shadow-md" />
                   </div>
-                  <h3 className="t-h3">Withdrawals and Account Payments</h3>
+                  <div>
+                    <span className="font-display text-xs font-bold uppercase tracking-wider text-gold">
+                      RAPID CASH-OUT
+                    </span>
+                    <h3 className="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">
+                      Withdrawals and Account Payments
+                    </h3>
+                  </div>
                 </div>
-                <p className="t-body !text-sm text-white/80">
+
+                <p className="mt-5 text-sm text-white/75 leading-relaxed">
                   If you request a withdrawal, follow the instructions available
                   on the platform. Withdrawal processing may depend on account
                   verification, the selected payment method and applicable
                   terms.
                 </p>
-                <p className="mt-4 font-display text-xs font-semibold uppercase tracking-wider text-white">
-                  Review the following details:
-                </p>
-                <ul className="mt-3 space-y-2 text-xs text-white/80">
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Withdrawal eligibility.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Minimum
-                    and maximum withdrawal limits.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Required account verification.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Processing times.
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Applicable withdrawal conditions.
-                  </li>
-                </ul>
-                <div className="mt-6 rounded-xl border border-white/10 bg-white/5 p-3.5 text-xs text-white/80">
+
+                {/* 3D Showcase Image */}
+                <div className="relative my-7 aspect-[16/10] w-full overflow-hidden rounded-2xl bg-gradient-to-b from-white/[0.03] to-black/60 border border-white/5 flex items-center justify-center p-4">
+                  <div className="pointer-events-none absolute inset-4 rounded-full bg-gold/20 blur-2xl" />
+                  <Image
+                    src="/images/lucky6/withdraw.png"
+                    alt="Withdrawals and Account Payments"
+                    fill
+                    className="object-contain p-2 transition-transform duration-500 group-hover:scale-105 drop-shadow-[0_15px_30px_rgba(0,0,0,0.8)]"
+                  />
+                  <div className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full border border-gold/40 bg-royal/90 px-3 py-1 text-xs font-semibold text-gold shadow-xl backdrop-blur-md">
+                    <Icon name="arrow-right" /> Rapid Cashouts
+                  </div>
+                </div>
+
+                {/* Checklist Section */}
+                <div className="space-y-2.5">
+                  <p className="font-display text-xs font-bold uppercase tracking-wider text-gold">
+                    Review the following details:
+                  </p>
+                  
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/20 text-gold">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Withdrawal eligibility.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/20 text-gold">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Minimum and maximum withdrawal limits.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/20 text-gold">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Required account verification.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/20 text-gold">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Processing times.</span>
+                    </div>
+
+                    <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs sm:text-sm text-white/85 transition-colors group-hover:border-white/10 group-hover:bg-white/[0.04]">
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-gold/20 text-gold">
+                        <Icon name="check" className="text-xs" />
+                      </div>
+                      <span>Applicable withdrawal conditions.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Bottom Note */}
+              <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-xs text-white/80 flex items-center gap-3">
+                <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold/20 text-gold font-bold text-xs">
+                  ℹ
+                </span>
+                <span>
                   For the latest information, refer to the payment terms
                   displayed on Betwin.
-                </div>
+                </span>
               </div>
             </div>
           </div>
@@ -885,35 +1018,31 @@ export default function Lucky6GameNamibiaPage() {
 
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {moreGames.map((game, idx) => (
-              <div
+              <Link
                 key={idx}
-                className="glass group overflow-hidden rounded-2xl border border-white/10 p-4 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1 reveal flex flex-col justify-between"
+                href={game.href}
+                className="group relative flex flex-col justify-start rounded-3xl bg-[#14161c] p-7 transition-all duration-300 hover:-translate-y-2 hover:bg-[#181a22] hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.8)]"
               >
-                <div>
-                  <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-crimson-deep/60">
-                    <Image
-                      src={game.img}
-                      alt={game.title}
-                      fill
-                      className="object-contain p-4 transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
-                  <h3 className="font-display text-base font-semibold text-white mt-4">
+                {/* 3D Visual floating directly on top without inner bordered box */}
+                <div className="relative aspect-square w-full flex items-center justify-center">
+                  <Image
+                    src={game.img}
+                    alt={game.title}
+                    fill
+                    className="object-contain p-2 transition-transform duration-500 group-hover:scale-110 drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]"
+                  />
+                </div>
+
+                {/* Content block: Uppercase bold title + clean body */}
+                <div className="mt-6">
+                  <h3 className="font-display text-lg font-black tracking-wide uppercase text-white group-hover:text-gold transition-colors duration-300">
                     {game.title}
                   </h3>
-                  <p className="mt-2 text-xs text-white/70 leading-relaxed">
+                  <p className="mt-3 text-xs text-white/70 leading-relaxed">
                     {game.desc}
                   </p>
                 </div>
-                <div className="mt-6">
-                  <Link
-                    href={game.href}
-                    className="btn btn-secondary w-full text-xs justify-center"
-                  >
-                    Play {game.title}
-                  </Link>
-                </div>
-              </div>
+              </Link>
             ))}
           </div>
 
@@ -948,27 +1077,28 @@ export default function Lucky6GameNamibiaPage() {
             {whyCards.map((card, idx) => (
               <div
                 key={idx}
-                className="glass group overflow-hidden rounded-2xl border border-white/10 p-4 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1 reveal"
+                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#18181f]/90 via-[#101014]/90 to-[#0c0c0e]/95 p-3 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-crimson/50 hover:shadow-[0_12px_32px_-8px_rgba(228,6,59,0.25)] flex flex-col justify-between"
               >
-                <div className="relative h-44 w-full overflow-hidden rounded-xl bg-crimson-deep/60">
-                  <Image
-                    src={card.img}
-                    alt={card.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 rounded-md bg-gold/90 px-2 py-0.5 font-display text-[10px] font-bold text-black uppercase">
-                    {card.tag}
-                  </span>
-                </div>
-                <div className="mt-4">
-                  <h3 className="font-display text-sm font-semibold text-white">
-                    {card.title}
-                  </h3>
-                  <p className="mt-2 text-xs text-white/70 leading-relaxed">
-                    {card.desc}
-                  </p>
+                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-crimson to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+                <div>
+                  <div className="relative h-44 w-full overflow-hidden rounded-xl bg-gradient-to-b from-white/[0.04] to-black/60 border border-white/5">
+                    <Image
+                      src={card.img}
+                      alt={card.title}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    {/* <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" /> */}
+                  </div>
+                  <div className="mt-4">
+                    <h3 className="font-display text-base font-bold text-white group-hover:text-gold transition-colors duration-300">
+                      {card.title}
+                    </h3>
+                    <p className="mt-2 text-xs text-white/70 leading-relaxed">
+                      {card.desc}
+                    </p>
+                  </div>
                 </div>
               </div>
             ))}

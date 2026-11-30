@@ -342,7 +342,7 @@ export default function SlotGamesNamibiaPage() {
                 <div className="about-floor opacity-80" />
                 <div className="relative w-full max-w-[560px] aspect-[16/11] flex items-center justify-center">
                   <Image
-                    src="/images/new_banner/slots_hero_premium.png"
+                    src="/images/slot-new/1.png"
                     alt="Slot Games Namibia 3D Slot Machine and Player"
                     width={600}
                     height={412}

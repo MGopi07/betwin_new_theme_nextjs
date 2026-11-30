@@ -86,30 +86,42 @@ const mobileFeatures = [
   {
     title: "Sign In to Your Account",
     desc: "Quickly and securely access your gaming profile using your verified credentials on mobile.",
+    icon: "log-in" as const,
   },
   {
     title: "Browse Bingo Games",
     desc: "Explore all supported bingo games and rooms directly from your mobile browser.",
+    icon: "gamepad-2" as const,
   },
   {
     title: "View Game Details",
     desc: "Inspect individual game rules, ticket structures, limits, and winning conditions on screen.",
+    icon: "circle-help" as const,
   },
   {
     title: "Access Your Bingo Card",
     desc: "Display and view your active bingo cards and tickets clearly on your phone or tablet.",
+    icon: "layout-grid" as const,
   },
   {
     title: "Follow Called Numbers",
     desc: "Watch numbers drawn in real time with clear visual highlights on your digital ticket.",
+    icon: "circle-dot" as const,
   },
   {
     title: "Review Account Information",
     desc: "Monitor your account balances, activity history, and settings from a single view.",
+    icon: "wallet" as const,
   },
   {
     title: "Manage Account Functions",
     desc: "Handle supported deposit methods, withdrawal requests, and player account services on mobile.",
+    icon: "shield-check" as const,
+  },
+  {
+    title: "24/7 Mobile Support",
+    desc: "Get instant assistance via live chat or WhatsApp whenever you need guidance on your mobile device.",
+    icon: "headset" as const,
   },
 ];
 
@@ -118,36 +130,43 @@ const registerSteps = [
     step: "01",
     title: "Visit Betwin.co.na",
     desc: "Open the official Betwin website using a supported device and browser.",
+    icon: "compass" as const,
   },
   {
     step: "02",
     title: "Open Registration Option",
     desc: "Select the registration or sign-up option provided on the platform.",
+    icon: "user-plus" as const,
   },
   {
     step: "03",
     title: "Complete Your Information",
-    desc: "Enter the details requested during registration. Make sure the information is accurate and belongs to you.",
+    desc: "Enter the details requested during registration. Ensure information is accurate and verified.",
+    icon: "shield-check" as const,
   },
   {
     step: "04",
     title: "Create Account Credentials",
-    desc: "Set up the required login information and create a secure password.",
+    desc: "Set up the required login information and create a secure personal password.",
+    icon: "key-round" as const,
   },
   {
     step: "05",
-    title: "Complete Any Verification",
-    desc: "If additional verification is requested, follow the instructions provided by the platform.",
+    title: "Complete Verification",
+    desc: "If additional verification is requested, complete the one-time authentication steps.",
+    icon: "circle-check" as const,
   },
   {
     step: "06",
     title: "Review the Terms",
-    desc: "Before using the account for gaming or transactions, review the applicable account, game and payment conditions.",
+    desc: "Review the applicable account rules, responsible gaming terms, and payment conditions.",
+    icon: "circle-help" as const,
   },
   {
     step: "07",
-    title: "Access the Bingo Section",
-    desc: "After completing registration, sign in and explore the bingo games currently available to your account.",
+    title: "Access the Bingo Rooms",
+    desc: "Sign in to your fresh dashboard and explore the active bingo rooms ready to join.",
+    icon: "gamepad-2" as const,
   },
 ];
 
@@ -155,32 +174,32 @@ const loginSteps = [
   {
     step: "01",
     title: "Open Betwin.co.na",
-    desc: "Visit the official Betwin platform using your preferred browser.",
+    desc: "Visit the official Betwin platform using your preferred mobile or desktop browser.",
   },
   {
     step: "02",
     title: "Select Login or Sign In",
-    desc: "Click on the Login or Sign In option located on the platform.",
+    desc: "Click on the Login button located at the top navigation bar.",
   },
   {
     step: "03",
     title: "Enter Your Registered Credentials",
-    desc: "Provide your registered username, phone number or email, and password.",
+    desc: "Provide your registered phone number or email and your secure password.",
   },
   {
     step: "04",
-    title: "Complete Any Requested Verification",
-    desc: "Follow on-screen prompts for any security verification if required.",
+    title: "Complete Security Verification",
+    desc: "Follow instant on-screen 2FA or security prompts if requested.",
   },
   {
     step: "05",
-    title: "Access Your Account",
-    desc: "Log in to view your dashboard, game balance, and settings.",
+    title: "Access Your Account & Wallet",
+    desc: "View your personal dashboard, balance, deposit options, and active session.",
   },
   {
     step: "06",
     title: "Navigate to Available Bingo Games",
-    desc: "Browse the bingo section and choose a suitable game to play.",
+    desc: "Jump straight into live bingo rooms, select tickets, and start playing.",
   },
 ];
 
@@ -188,26 +207,32 @@ const choosingCriteria = [
   {
     title: "Check the Number Range",
     desc: "Understand which numbers can appear during the game (e.g. 1-75 or 1-90).",
+    icon: "circle-dot" as const,
   },
   {
     title: "Understand the Card",
-    desc: "Look at how the numbers are arranged on the ticket or card.",
+    desc: "Look at how the numbers are arranged on the ticket, card grid, or speed matrix.",
+    icon: "layout-grid" as const,
   },
   {
     title: "Check the Winning Pattern",
-    desc: "Know what needs to be completed for a winning result (line, pattern, or full card).",
+    desc: "Know what needs to be completed for a winning result (line, pattern, or full house).",
+    icon: "trophy" as const,
   },
   {
     title: "Review the Entry Conditions",
-    desc: "If the game requires a payment or ticket purchase, understand the amount before confirming.",
+    desc: "If the game requires ticket purchase, understand the price tiers before confirming.",
+    icon: "wallet" as const,
   },
   {
     title: "Consider Your Device",
-    desc: "If you prefer mobile gaming, check that the game works properly on your device.",
+    desc: "Ensure seamless mobile or desktop responsiveness for fast real-time calls.",
+    icon: "smartphone" as const,
   },
   {
     title: "Read the Game Rules",
-    desc: "The rules are the most reliable source of information for the particular game you are considering.",
+    desc: "Check RTP percentages, extra ball options, jackpot conditions, and round limits.",
+    icon: "shield-check" as const,
   },
 ];
 
@@ -361,9 +386,9 @@ export default function BingoGamesNamibiaPage() {
 
             <div className="lg:col-span-5">
               <div className="about-showcase">
-                <div className="about-floor" />
+                {/* <div className="about-floor" /> */}
                 <Image
-                  src="/images/new_banner/bingo_hero.png"
+                  src="/images/bingo-new/11.png"
                   alt="Bingo Games Online in Namibia"
                   width={520}
                   height={520}
@@ -379,44 +404,63 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 2. Explore Bingo Games Online in Namibia ── */}
       <section className="section bg-band section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          {/* Image side */}
           <div
             data-reveal="left"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[480px]">
-              {/* Multi-layered ambient lighting behind floating bingo artwork */}
+            <div className="relative w-full max-w-[560px]">
+              {/* Ambient glows */}
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-crimson/30 blur-3xl"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                className="pointer-events-none absolute inset-4 -z-10 rounded-full bg-gold/15 blur-2xl"
                 aria-hidden="true"
               />
+
+              {/* Decorative ring */}
+              {/* <div
+                className="pointer-events-none absolute inset-0 -z-10 rounded-full border border-white/5"
+                aria-hidden="true"
+              /> */}
 
               <Image
-                src="/images/banner/bingo.png"
-                width={500}
-                height={400}
+                src="/images/bingo-new/22.png"
+                width={580}
+                height={480}
                 loading="lazy"
                 alt="Online bingo entertainment"
-                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain drop-shadow-[0_32px_56px_rgba(0,0,0,0.95)] transition-transform duration-700 hover:scale-[1.04]"
               />
 
-              {/* Floating Badge */}
-              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="sparkles" /> Classic &amp; Modern Rooms
+              {/* Floating badge — classic rooms */}
+              <div className="absolute -bottom-4 left-6 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-surface/95 px-4 py-2 text-xs font-semibold text-snow shadow-2xl backdrop-blur-md">
+                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-crimson/80">
+                  <Icon name="sparkles" className="h-3 w-3" />
+                </span>
+                Classic &amp; Modern Rooms
+              </div>
+
+              {/* Stat chip top-right */}
+              <div className="absolute -top-3 right-6 z-20 flex items-center gap-2 rounded-full border border-gold/30 bg-surface/90 px-3.5 py-1.5 text-xs font-semibold text-gold shadow-xl backdrop-blur-md">
+                <Icon name="zap" className="h-3 w-3" /> Instant Play
               </div>
             </div>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <p className="eyebrow"># Game Exploration</p>
-            <h2 className="t-h2 mt-2">
-              Explore Bingo Games Online in{" "}
-              <span className="text-gold-grad">Namibia</span>
-            </h2>
-            <p className="t-body mt-4">
+          {/* Content side */}
+          <div data-reveal="right" className="reveal space-y-6">
+            <div>
+              <p className="eyebrow"># Game Exploration</p>
+              <h2 className="t-h2 mt-2">
+                Explore Bingo Games Online in{" "}
+                <span className="text-gold-grad">Namibia</span>
+              </h2>
+            </div>
+
+            <p className="t-body text-white/80 leading-relaxed">
               Online bingo combines a familiar game concept with the convenience
               of digital access. Instead of using a printed ticket at a physical
               venue, the bingo card or ticket is presented through the online
@@ -424,49 +468,45 @@ export default function BingoGamesNamibiaPage() {
               numbers are identified on the player&apos;s card according to the
               game&apos;s format.
             </p>
-            <p className="t-body mt-3">
-              The experience can differ from one bingo game to another. Some
-              games may use different number ranges, card designs or winning
-              patterns, which is why checking individual game information is
-              important before playing.
+
+            <p className="t-body text-white/70 leading-relaxed !text-sm">
+              The experience can differ from one bingo game to another — some
+              use different number ranges, card designs or winning patterns,
+              which is why checking individual game information is important
+              before playing.
             </p>
-            <p className="t-body mt-4 font-semibold text-white">
-              When exploring Bingo Games Online in Namibia, look at:
-            </p>
-            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> The type of
-                bingo game
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Number
-                range
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Card or
-                ticket format
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Winning
-                requirements
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Entry
-                conditions
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Game limits
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Available
-                features
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Applicable
-                account terms
+
+            {/* What to look at — styled checklist cards */}
+            <div>
+              <p className="text-sm font-semibold text-white mb-3 flex items-center gap-2">
+                <span className="inline-block h-px w-5 bg-crimson rounded" />
+                When exploring Bingo Games Online in Namibia, look at:
+              </p>
+              <div className="grid grid-cols-2 gap-2.5">
+                {[
+                  "The type of bingo game",
+                  "Number range",
+                  "Card or ticket format",
+                  "Winning requirements",
+                  "Entry conditions",
+                  "Game limits",
+                  "Available features",
+                  "Applicable account terms",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center gap-2.5 rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 text-xs font-medium text-white/85 backdrop-blur-sm transition-colors hover:border-gold/30 hover:text-white"
+                  >
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-crimson/20 text-crimson">
+                      <Icon name="check" className="h-3 w-3 text-gold" />
+                    </span>
+                    {item}
+                  </div>
+                ))}
               </div>
             </div>
-            <p className="t-body mt-4 !text-xs text-white/70">
+
+            <p className="text-xs text-white/50 italic">
               Knowing these details beforehand gives you a clearer understanding
               of the game you are about to enter.
             </p>
@@ -477,85 +517,103 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 3. A Digital Bingo Experience for Namibian Players ── */}
       <section className="section section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div data-reveal="left" className="reveal">
-            <p className="eyebrow">Digital Evolution</p>
-            <h2 className="t-h2 mt-2">
-              A Digital Bingo Experience for{" "}
-              <span className="text-gold-grad">Namibian Players</span>
-            </h2>
-            <p className="t-body mt-4">
+          {/* Content side */}
+          <div data-reveal="left" className="reveal space-y-6">
+            <div>
+              <p className="eyebrow">Digital Evolution</p>
+              <h2 className="t-h2 mt-2">
+                A Digital Bingo Experience for{" "}
+                <span className="text-gold-grad">Namibian Players</span>
+              </h2>
+            </div>
+
+            <p className="t-body text-white/80 leading-relaxed">
               Traditional bingo is usually associated with a physical location,
               printed cards and manually marked numbers. Online bingo moves
               those elements onto a digital screen.
             </p>
-            <p className="t-body mt-3">
+            <p className="t-body text-white/70 leading-relaxed !text-sm">
               The basic concept remains easy to recognise: you select a game,
               receive or select the relevant ticket or card, follow the numbers
               drawn during the round, and check your card against the
               game&apos;s winning requirement.
             </p>
-            <p className="t-body mt-4 font-semibold text-white">
-              Depending on the game, you may be able to view:
-            </p>
-            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Your bingo
-                card
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Numbers
-                being called
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Game
-                information
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Winning
-                conditions
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Account
-                details
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Available
-                playing options
+
+            {/* What you can view */}
+            <div>
+              <p className="text-sm font-semibold text-white mb-3 flex items-center gap-2">
+                <span className="inline-block h-px w-5 bg-crimson rounded" />
+                Depending on the game, you may be able to view:
+              </p>
+              <div className="grid grid-cols-2 gap-2.5">
+                {[
+                  "Your bingo card",
+                  "Numbers being called",
+                  "Game information",
+                  "Winning conditions",
+                  "Account details",
+                  "Available playing options",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center gap-2.5 rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 text-xs font-medium text-white/85 backdrop-blur-sm transition-colors hover:border-gold/30 hover:text-white"
+                  >
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-crimson/20">
+                      <Icon name="check" className="h-3 w-3 text-gold" />
+                    </span>
+                    {item}
+                  </div>
+                ))}
               </div>
             </div>
-            <div className="mt-8">
+
+            <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href={getRouteUrl("register")}
                 className="btn btn-primary shadow-glow-sm"
               >
                 <Icon name="play" /> Start Playing Today
               </Link>
+              <Link href="#formats" className="btn btn-secondary">
+                <Icon name="layout-grid" /> View Formats
+              </Link>
             </div>
           </div>
 
+          {/* Image side */}
           <div
             data-reveal="right"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[480px]">
+            <div className="relative w-full max-w-[560px]">
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-crimson/30 blur-3xl"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                className="pointer-events-none absolute inset-4 -z-10 rounded-full bg-gold/15 blur-2xl"
                 aria-hidden="true"
               />
               <Image
-                src="/images/bingo/7.png"
-                width={500}
-                height={400}
+                src="/images/bingo-new/33.png"
+                width={580}
+                height={480}
                 loading="lazy"
                 alt="Digital bingo experience"
-                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain drop-shadow-[0_32px_56px_rgba(0,0,0,0.95)] transition-transform duration-700 hover:scale-[1.04]"
               />
-              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="circle-dot" /> Live Callouts
+              {/* Live callouts badge */}
+              <div className="absolute -bottom-4 right-6 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-surface/95 px-4 py-2 text-xs font-semibold text-snow shadow-2xl backdrop-blur-md">
+                <span className="relative flex h-2 w-2">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-crimson opacity-75" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-crimson" />
+                </span>
+                Live Callouts
+              </div>
+
+              {/* Top chip */}
+              <div className="absolute -top-3 left-6 z-20 flex items-center gap-2 rounded-full border border-gold/30 bg-surface/90 px-3.5 py-1.5 text-xs font-semibold text-gold shadow-xl backdrop-blur-md">
+                <Icon name="shield-check" className="h-3 w-3" /> Secure & Fair
               </div>
             </div>
           </div>
@@ -597,91 +655,129 @@ export default function BingoGamesNamibiaPage() {
             data-reveal="left"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[480px]">
+            <div className="relative w-full max-w-[560px]">
+              {/* Multi-layered ambient lighting behind floating bingo artwork */}
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-crimson/30 blur-3xl"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                className="pointer-events-none absolute inset-4 -z-10 rounded-full bg-gold/15 blur-2xl"
                 aria-hidden="true"
               />
+              {/* <div
+                className="pointer-events-none absolute inset-0 -z-10 rounded-full border border-white/5"
+                aria-hidden="true"
+              /> */}
+
               <Image
                 src="/images/bingo/6.png"
-                width={500}
-                height={400}
+                width={580}
+                height={480}
                 loading="lazy"
                 alt="How bingo works online"
-                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain transition-transform duration-700 hover:scale-[1.04]"
               />
-              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="sparkles" /> Automated Mechanics
+
+              {/* Floating Badge */}
+              <div className="absolute -bottom-4 left-6 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-surface/95 px-4 py-2 text-xs font-semibold text-snow shadow-2xl backdrop-blur-md">
+                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-crimson/80">
+                  <Icon name="sparkles" className="h-3 w-3" />
+                </span>
+                Automated Mechanics
+              </div>
+
+              {/* Top stat chip */}
+              <div className="absolute -top-3 right-6 z-20 flex items-center gap-2 rounded-full border border-gold/30 bg-surface/90 px-3.5 py-1.5 text-xs font-semibold text-gold shadow-xl backdrop-blur-md">
+                <Icon name="zap" className="h-3 w-3" /> Auto-Daub &amp; Draw
               </div>
             </div>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <p className="eyebrow"># Game Mechanics</p>
-            <h2 className="t-h2 mt-2">
-              How Bingo Works <span className="text-gold-grad">Online</span>
-            </h2>
-            <p className="t-body mt-4">
+          <div data-reveal="right" className="reveal space-y-6">
+            <div>
+              <p className="eyebrow"># Game Mechanics</p>
+              <h2 className="t-h2 mt-2">
+                How Bingo Works <span className="text-gold-grad">Online</span>
+              </h2>
+            </div>
+
+            <p className="t-body text-white/80 leading-relaxed">
               You do not need extensive experience to understand the basic idea
               behind online bingo. Once you open a game, the platform presents
               the relevant card or ticket and the information required to follow
-              the round.
+              the round seamlessly.
             </p>
-            <div className="mt-6 space-y-3 text-xs text-white/80">
-              <div>
-                <span className="font-semibold text-white">Select a Game:</span>{" "}
-                Start by browsing the available bingo options and choosing a
-                format that interests you.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Read the Game Information:
-                </span>{" "}
-                Check the rules, number range, ticket structure and winning
-                requirement.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Enter the Round:
-                </span>{" "}
-                Follow the instructions displayed by the selected game.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Follow the Draw:
-                </span>{" "}
-                Numbers are generated or drawn according to the rules of that
-                game.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Check Your Card:
-                </span>{" "}
-                When a number matches one on your card, the online interface may
-                highlight or mark it.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Watch the Winning Condition:
-                </span>{" "}
-                The objective depends on the selected bingo format.
-              </div>
-              <div>
-                <span className="font-semibold text-white">
-                  Check the Result:
-                </span>{" "}
-                Once the relevant condition is reached, the platform determines
-                the result according to the game&apos;s rules.
-              </div>
+
+            {/* Step-by-step Interactive cards */}
+            <div className="space-y-2.5">
+              {[
+                {
+                  step: "01",
+                  title: "Select a Game",
+                  desc: "Browse available bingo rooms and choose a format that matches your preference.",
+                  icon: "compass" as const,
+                },
+                {
+                  step: "02",
+                  title: "Read Game Rules",
+                  desc: "Review number ranges, ticket pricing, pattern structures, and winning conditions.",
+                  icon: "circle-help" as const,
+                },
+                {
+                  step: "03",
+                  title: "Enter the Round",
+                  desc: "Pick your tickets or cards and join the upcoming draw session.",
+                  icon: "play" as const,
+                },
+                {
+                  step: "04",
+                  title: "Follow the Draw & Matches",
+                  desc: "RNG numbers are drawn; matches on your card are highlighted and automatically tracked.",
+                  icon: "check" as const,
+                },
+                {
+                  step: "05",
+                  title: "Instant Results & Settlement",
+                  desc: "When winning patterns occur, the round concludes and payouts settle instantaneously.",
+                  icon: "trophy" as const,
+                },
+              ].map((item) => (
+                <div
+                  key={item.step}
+                  className="group relative flex items-start gap-3.5 rounded-2xl border border-white/8 bg-surface/60 p-3.5 backdrop-blur-md transition-all duration-300 hover:border-gold/30 hover:bg-surface/90 hover:translate-x-1"
+                >
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-crimson/25 to-gold/20 border border-white/10 font-display text-xs font-bold text-gold group-hover:border-gold/40">
+                    {item.step}
+                  </span>
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-2">
+                      <h3 className="font-display text-sm font-semibold text-white group-hover:text-gold transition-colors">
+                        {item.title}
+                      </h3>
+                    </div>
+                    <p className="mt-0.5 text-xs text-white/70 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
-            <p className="t-body mt-4 !text-xs text-gold">
-              The most important point is simple: do not assume every bingo game
-              follows exactly the same rules.
-            </p>
+
+            {/* Pro Tip Box */}
+            <div className="flex items-start gap-3 rounded-2xl border border-gold/25 bg-gold/5 p-3.5 backdrop-blur-sm">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold/20 text-gold">
+                <Icon name="sparkles" className="h-3.5 w-3.5" />
+              </span>
+              <p className="text-xs text-gold/90 leading-relaxed">
+                <strong className="text-gold font-semibold">
+                  Important Note:
+                </strong>{" "}
+                Always review the specific payout table and pattern requirements
+                before entering, as rules vary across 75-ball, 90-ball, and
+                speed variants.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -737,47 +833,71 @@ export default function BingoGamesNamibiaPage() {
       <section className="section section-deferred">
         <div className="wrap">
           <div className="mx-auto max-w-3xl text-center reveal">
-            <p className="eyebrow"># Mobile Access</p>
+            <span className="tag">
+              <Icon name="smartphone" /> # Mobile Access
+            </span>
             <h2 className="t-h2 mt-4">
               Play Bingo Online Namibia on{" "}
               <span className="text-gold-grad">Mobile</span>
             </h2>
-            <p className="t-lead mt-4">
-              A smartphone can make online bingo accessible without requiring a
-              desktop computer. If mobile access is supported, you can use a
-              compatible browser or official platform option to explore
-              available bingo games.
+            <p className="t-lead mt-4 text-white/80">
+              A smartphone puts the entire bingo floor in the palm of your hand
+              without requiring a desktop computer. Access full rooms, instant
+              deposits, and live draw tracking from any compatible mobile
+              browser.
             </p>
           </div>
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Feature Grid with icons, number pill, and subtle gradients */}
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {mobileFeatures.map((feat, idx) => (
               <div
                 key={idx}
-                className="glass p-5 reveal flex flex-col justify-between"
+                className="group relative flex flex-col justify-between rounded-2xl border border-white/8 bg-surface/50 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-gold/30 hover:bg-surface/85 hover:shadow-xl reveal"
               >
                 <div>
-                  <span className="font-display text-xs font-bold text-gold">
-                    0{idx + 1}
-                  </span>
-                  <h4 className="font-display text-sm font-semibold text-white mt-1">
+                  <div className="flex items-center justify-between">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-crimson/15 text-gold border border-white/10 group-hover:border-gold/40 transition-colors">
+                      <Icon name={feat.icon} className="h-4 w-4 text-gold" />
+                    </span>
+                    <span className="font-display text-xs font-bold text-white/40 group-hover:text-gold transition-colors">
+                      0{idx + 1}
+                    </span>
+                  </div>
+
+                  <h3 className="font-display text-sm font-semibold text-white mt-4 group-hover:text-gold transition-colors">
                     {feat.title}
-                  </h4>
+                  </h3>
                   <p className="mt-2 text-xs text-white/70 leading-relaxed">
                     {feat.desc}
                   </p>
+                </div>
+
+                <div className="mt-4 pt-3 border-t border-white/5 flex items-center gap-1.5 text-[11px] font-medium text-white/40 group-hover:text-gold/80 transition-colors">
+                  <span>Fast Access</span>
+                  <Icon
+                    name="chevron-right"
+                    className="h-3 w-3 transition-transform group-hover:translate-x-0.5"
+                  />
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 glass p-4 rounded-xl border border-white/10 text-xs text-white/75 reveal">
-            <div>
-              For a smoother experience, use a reliable internet connection and
-              an updated compatible browser.
+          {/* Bottom Security / Connection Banner */}
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-white/10 bg-gradient-to-r from-surface/80 via-surface/60 to-surface/80 p-5 backdrop-blur-md text-xs reveal">
+            <div className="flex items-center gap-3 text-white/75">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/5 border border-white/10 text-gold">
+                <Icon name="sparkles" className="h-3.5 w-3.5" />
+              </span>
+              <span>
+                For a smoother experience, use a reliable internet connection
+                and an updated compatible browser.
+              </span>
             </div>
-            <div className="text-gold font-semibold shrink-0">
-              Always use the official Betwin website or official access method.
+            <div className="flex items-center gap-2 text-gold font-semibold shrink-0 bg-gold/10 px-3.5 py-1.5 rounded-full border border-gold/25">
+              <Icon name="shield-check" className="h-3.5 w-3.5" />
+              <span>Always verify the official Betwin platform</span>
             </div>
           </div>
         </div>
@@ -786,87 +906,96 @@ export default function BingoGamesNamibiaPage() {
       {/* ── 8. Real-Money Bingo Games in Namibia ── */}
       <section className="section bg-band section-deferred">
         <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div data-reveal="left" className="reveal">
-            <p className="eyebrow"># Real Money Play</p>
-            <h2 className="t-h2 mt-2">
-              Real-Money Bingo Games in{" "}
-              <span className="text-gold-grad">Namibia</span>
-            </h2>
-            <p className="t-body mt-4">
+          <div data-reveal="left" className="reveal space-y-6">
+            <div>
+              <p className="eyebrow"># Real Money Play</p>
+              <h2 className="t-h2 mt-2">
+                Real-Money Bingo Games in{" "}
+                <span className="text-gold-grad">Namibia</span>
+              </h2>
+            </div>
+
+            <p className="t-body text-white/80 leading-relaxed">
               Some players are interested in online bingo where real money is
               involved. If real-money bingo is available to an eligible account,
               it should be approached differently from casual entertainment
               because money is at risk.
             </p>
-            <p className="t-body mt-3 font-semibold text-white">
-              Before participating, understand:
-            </p>
-            <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-white/80">
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> The amount
-                required to enter
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> The
-                game&apos;s rules
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> The winning
-                conditions
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Deposit
-                requirements
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Withdrawal
-                requirements
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Applicable
-                account terms
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" />{" "}
-                Verification requirements
-              </div>
-              <div className="flex items-center gap-2">
-                <Icon name="check" className="text-gold shrink-0" /> Your own
-                spending limit
+
+            <div>
+              <p className="text-sm font-semibold text-white mb-3 flex items-center gap-2">
+                <span className="inline-block h-px w-5 bg-crimson rounded" />
+                Before participating, understand:
+              </p>
+              <div className="grid grid-cols-2 gap-2.5">
+                {[
+                  "The amount required to enter",
+                  "The game's rules",
+                  "The winning conditions",
+                  "Deposit requirements",
+                  "Withdrawal requirements",
+                  "Applicable account terms",
+                  "Verification requirements",
+                  "Your own spending limit",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center gap-2.5 rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 text-xs font-medium text-white/85 backdrop-blur-sm transition-colors hover:border-gold/30 hover:text-white"
+                  >
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-crimson/20">
+                      <Icon name="check" className="h-3 w-3 text-gold" />
+                    </span>
+                    {item}
+                  </div>
+                ))}
               </div>
             </div>
-            <p className="t-body mt-4 !text-xs text-white/70">
-              There is no guaranteed result in bingo. A previous win does not
-              make another win certain, and a previous loss does not mean that
-              the next round will produce a better outcome. Treat real-money
-              bingo as entertainment rather than a way to generate regular
-              income.
-            </p>
+
+            {/* Responsible gaming notice */}
+            <div className="flex items-start gap-3 rounded-2xl border border-white/10 bg-surface/80 p-4 backdrop-blur-md">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold/15 text-gold">
+                <Icon name="shield-check" className="h-3.5 w-3.5" />
+              </span>
+              <p className="text-xs text-white/70 leading-relaxed">
+                There is no guaranteed result in bingo. Treat real-money bingo
+                as entertainment rather than a way to generate regular income.
+                Play responsibly.
+              </p>
+            </div>
           </div>
 
           <div
             data-reveal="right"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[480px]">
+            <div className="relative w-full max-w-[430px]">
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/30 blur-2xl"
                 aria-hidden="true"
               />
-              <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+              {/* <div
+                className="pointer-events-none absolute inset-3 -z-10 rounded-full bg-gold/15 blur-xl"
                 aria-hidden="true"
-              />
+              /> */}
+
               <Image
-                src="/images/bingo/secure_bingo.jpg"
-                width={500}
-                height={350}
+                src="/images/bingo-new/55.png"
+                width={440}
+                height={370}
                 loading="lazy"
                 alt="Real money bingo games in Namibia"
-                className="relative z-10 h-auto w-full rounded-2xl object-cover filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_44px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="shield-check" /> Certified Payouts
+
+              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-surface/95 px-3.5 py-1.5 text-xs font-semibold text-snow shadow-xl backdrop-blur-md">
+                <span className="flex h-4 w-4 items-center justify-center rounded-full bg-gold/80 text-black">
+                  <Icon name="shield-check" className="h-2.5 w-2.5" />
+                </span>
+                Certified Payouts
+              </div>
+
+              <div className="absolute -top-2.5 left-4 z-20 flex items-center gap-1.5 rounded-full border border-gold/30 bg-surface/90 px-3 py-1 text-xs font-semibold text-gold shadow-lg backdrop-blur-md">
+                <Icon name="zap" className="h-3 w-3" /> Instant Settlement
               </div>
             </div>
           </div>
@@ -877,36 +1006,77 @@ export default function BingoGamesNamibiaPage() {
       <section className="section section-deferred">
         <div className="wrap">
           <div className="mx-auto max-w-3xl text-center reveal">
-            <p className="eyebrow">7 Easy Steps</p>
+            <span className="tag">
+              <Icon name="user-plus" /> 7 Easy Steps
+            </span>
             <h2 className="t-h2 mt-4">
               Register to Play Bingo Online{" "}
               <span className="text-gold-grad">Namibia</span>
             </h2>
-            <p className="t-lead mt-4">
+            <p className="t-lead mt-4 text-white/80">
               Getting started begins with creating an eligible Betwin account.
               Follow these simple steps:
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {registerSteps.map((item, idx) => (
               <div
                 key={idx}
-                className="glass p-5 reveal flex flex-col justify-between"
+                className="group relative flex flex-col justify-between rounded-2xl border border-white/8 bg-surface/50 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-gold/30 hover:bg-surface/85 hover:shadow-xl reveal"
               >
                 <div>
-                  <span className="font-display text-xs font-bold tracking-wider text-gold">
-                    STEP {item.step}
-                  </span>
-                  <h4 className="font-display text-sm font-semibold text-white mt-2">
+                  <div className="flex items-center justify-between">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-crimson/15 text-gold border border-white/10 group-hover:border-gold/40 transition-colors">
+                      <Icon name={item.icon} className="h-4 w-4 text-gold" />
+                    </span>
+                    <span className="font-display text-xs font-bold text-white/40 group-hover:text-gold transition-colors">
+                      STEP {item.step}
+                    </span>
+                  </div>
+
+                  <h3 className="font-display text-sm font-semibold text-white mt-4 group-hover:text-gold transition-colors">
                     {item.title}
-                  </h4>
+                  </h3>
                   <p className="mt-2 text-xs text-white/70 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
+
+                <div className="mt-4 pt-3 border-t border-white/5 flex items-center gap-1.5 text-[11px] font-medium text-white/40 group-hover:text-gold/80 transition-colors">
+                  <span>Fast Setup</span>
+                  <Icon
+                    name="chevron-right"
+                    className="h-3 w-3 transition-transform group-hover:translate-x-0.5"
+                  />
+                </div>
               </div>
             ))}
+
+            {/* 8th CTA Card to balance the 4-column layout */}
+            <div className="relative flex flex-col justify-between rounded-2xl border border-gold/30 bg-gradient-to-br from-crimson/30 via-surface/90 to-surface/90 p-5 shadow-glow-sm reveal">
+              <div>
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gold/20 text-gold border border-gold/30">
+                  <Icon name="sparkles" className="h-4 w-4" />
+                </span>
+                <h3 className="font-display text-base font-bold text-white mt-4">
+                  Ready to Jump In?
+                </h3>
+                <p className="mt-2 text-xs text-white/80 leading-relaxed">
+                  Join Betwin today to explore verified rooms, progressive
+                  jackpots, and promotions.
+                </p>
+              </div>
+
+              <div className="mt-5">
+                <Link
+                  href={getRouteUrl("register")}
+                  className="btn btn-primary !h-10 !text-xs w-full justify-center shadow-glow-sm"
+                >
+                  <Icon name="arrow-right" /> Create Account
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -918,66 +1088,82 @@ export default function BingoGamesNamibiaPage() {
             data-reveal="left"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[440px]">
+            <div className="relative w-full max-w-[560px]">
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-crimson/30 blur-3xl"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                className="pointer-events-none absolute inset-4 -z-10 rounded-full bg-gold/15 blur-2xl"
                 aria-hidden="true"
               />
+              {/* <div
+                className="pointer-events-none absolute inset-0 -z-10 rounded-full border border-white/5"
+                aria-hidden="true"
+              /> */}
+
               <Image
-                src="/images/bingo/login_illustration.jpg"
-                width={500}
-                height={400}
+                src="/images/bingo-new/6.png"
+                width={580}
+                height={480}
                 loading="lazy"
                 alt="Already have an account? Log in"
-                className="relative z-10 h-auto w-full rounded-2xl object-cover filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_32px_56px_rgba(0,0,0,0.95)] transition-transform duration-700 hover:scale-[1.04]"
               />
-              <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="user-plus" /> Fast Account Access
+
+              <div className="absolute -bottom-4 left-6 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-surface/95 px-4 py-2 text-xs font-semibold text-snow shadow-2xl backdrop-blur-md">
+                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-crimson/80">
+                  <Icon name="user-plus" className="h-3 w-3" />
+                </span>
+                Fast Account Access
+              </div>
+
+              <div className="absolute -top-3 right-6 z-20 flex items-center gap-2 rounded-full border border-gold/30 bg-surface/90 px-3.5 py-1.5 text-xs font-semibold text-gold shadow-xl backdrop-blur-md">
+                <Icon name="zap" className="h-3 w-3" /> 1-Click Login
               </div>
             </div>
           </div>
 
-          <div data-reveal="right" className="reveal">
-            <p className="eyebrow"># Existing Players</p>
-            <h2 className="t-h2 mt-2">
-              Already Have an Account?{" "}
-              <span className="text-gold-grad">Log In</span>
-            </h2>
-            <p className="t-body mt-4">
+          <div data-reveal="right" className="reveal space-y-6">
+            <div>
+              <p className="eyebrow"># Existing Players</p>
+              <h2 className="t-h2 mt-2">
+                Already Have an Account?{" "}
+                <span className="text-gold-grad">Log In</span>
+              </h2>
+            </div>
+
+            <p className="t-body text-white/80 leading-relaxed">
               Existing players can access their Betwin account through the
               official login option. The usual process is:
             </p>
 
-            <div className="mt-6 space-y-3">
+            {/* Interactive Step Timeline Cards */}
+            <div className="space-y-2.5">
               {loginSteps.map((st, idx) => (
                 <div
                   key={idx}
-                  className="flex items-start gap-3 text-xs text-white/80"
+                  className="group flex items-start gap-3 rounded-xl border border-white/8 bg-surface/50 p-3 backdrop-blur-sm transition-all duration-300 hover:border-gold/30 hover:bg-surface/80 hover:translate-x-1"
                 >
-                  <span className="font-display font-bold text-gold shrink-0">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-crimson/20 border border-white/10 font-display text-xs font-bold text-gold group-hover:border-gold/40">
                     0{idx + 1}
                   </span>
-                  <div>
-                    <span className="font-semibold text-white">
+                  <div className="text-xs">
+                    <span className="font-semibold text-white group-hover:text-gold transition-colors">
                       {st.title}:{" "}
                     </span>
-                    <span>{st.desc}</span>
+                    <span className="text-white/70">{st.desc}</span>
                   </div>
                 </div>
               ))}
             </div>
 
-            <p className="t-body mt-4 !text-xs text-white/70">
+            <p className="text-xs text-white/50 italic">
               If you cannot remember your credentials, use the account-recovery
-              options provided by the platform. Never give your password to
-              another person.
+              options. Never share your password with anyone.
             </p>
 
-            <div className="mt-6">
+            <div className="pt-2">
               <Link
                 href={getRouteUrl("login")}
                 className="btn btn-primary shadow-glow-sm"
@@ -993,26 +1179,40 @@ export default function BingoGamesNamibiaPage() {
       <section className="section section-deferred">
         <div className="wrap">
           <div className="mx-auto max-w-3xl text-center reveal">
-            <p className="eyebrow"># Game Selection</p>
+            <span className="tag">
+              <Icon name="layout-grid" /> # Game Selection
+            </span>
             <h2 className="t-h2 mt-4">
               Choosing the Right{" "}
               <span className="text-gold-grad">Bingo Game</span>
             </h2>
-            <p className="t-lead mt-4">
-              Not every bingo game will suit every player. Instead of selecting
-              a game simply because it looks attractive, compare the details
-              that affect the actual playing experience.
+            <p className="t-lead mt-4 text-white/80">
+              Not every bingo game will suit every player. Compare the details
+              that shape your gaming experience before selecting a room.
             </p>
           </div>
 
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {choosingCriteria.map((c, idx) => (
-              <div key={idx} className="glass p-6 reveal">
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gold/10 font-display text-xs font-bold text-gold">
-                  {idx + 1}
+              <div
+                key={idx}
+                className="group relative flex flex-col rounded-2xl border border-white/8 bg-surface/50 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/30 hover:bg-surface/85 hover:shadow-2xl reveal"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-crimson/15 text-gold border border-white/10 group-hover:border-gold/40 transition-colors">
+                    <Icon name={c.icon} className="h-5 w-5 text-gold" />
+                  </span>
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gold/10 font-display text-xs font-bold text-gold">
+                    {idx + 1}
+                  </span>
                 </div>
-                <h3 className="t-h3 mt-3">{c.title}</h3>
-                <p className="t-body mt-2 !text-xs text-white/75">{c.desc}</p>
+
+                <h3 className="font-display text-base font-semibold text-white mt-5 group-hover:text-gold transition-colors">
+                  {c.title}
+                </h3>
+                <p className="mt-2 text-xs text-white/70 leading-relaxed">
+                  {c.desc}
+                </p>
               </div>
             ))}
           </div>
@@ -1034,149 +1234,179 @@ export default function BingoGamesNamibiaPage() {
             </p>
           </div>
 
-          <div className="mt-12 space-y-12">
+          <div className="mt-12 space-y-8">
             {/* Deposits Row */}
-            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div className="reveal" data-reveal="left">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 text-gold">
-                    <Icon name="wallet" />
+            <div className="rounded-3xl border border-white/10 bg-surface/55 p-6 sm:p-8 lg:p-10 backdrop-blur-md shadow-2xl transition-colors duration-300 hover:border-gold/25">
+              <div className="grid items-center gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-12">
+                <div className="reveal" data-reveal="left">
+                  <div className="flex items-center gap-3.5">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gold/25 bg-gold/10 text-gold shadow-sm">
+                      <Icon name="wallet" className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-gold/80">
+                        Wallet Funding
+                      </p>
+                      <h3 className="t-h3 mt-0.5">Deposits for Online Bingo</h3>
+                    </div>
                   </div>
-                  <h3 className="t-h3">Deposits for Online Bingo</h3>
+                  <p className="mt-4 text-sm leading-relaxed text-white/80">
+                    If you decide to participate in a real-money game, review the
+                    available deposit information before transferring funds.
+                    Check the current platform for:
+                  </p>
+                  <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
+                    {[
+                      "Supported payment methods",
+                      "Deposit limits",
+                      "Transaction requirements",
+                      "Verification conditions",
+                      "Any applicable payment terms",
+                    ].map((item, idx, arr) => (
+                      <div
+                        key={item}
+                        className={`flex items-center gap-2.5 rounded-xl border border-white/8 bg-white/[0.03] px-3.5 py-2.5 text-xs sm:text-[13px] text-white/90 ${
+                          idx === arr.length - 1 ? "sm:col-span-2" : ""
+                        }`}
+                      >
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold/15 text-gold">
+                          <Icon name="check" className="h-3 w-3" />
+                        </span>
+                        <span>{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-white/8 bg-black/25 px-4 py-3 text-xs leading-relaxed text-white/65">
+                    <Icon
+                      name="badge-check"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-gold/80"
+                    />
+                    <p>
+                      Always confirm the amount and payment method before
+                      completing a transaction. Payment options can change, so
+                      current information displayed by the operator takes
+                      priority.
+                    </p>
+                  </div>
                 </div>
-                <p className="t-body !text-sm">
-                  If you decide to participate in a real-money game, review the
-                  available deposit information before transferring funds. Check
-                  the current platform for:
-                </p>
-                <div className="mt-4 space-y-2 text-xs text-white/80">
-                  <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Supported payment methods
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Deposit
-                    limits
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Transaction requirements
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" />{" "}
-                    Verification conditions
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Icon name="check" className="text-gold shrink-0" /> Any
-                    applicable payment terms
-                  </div>
-                </div>
-                <p className="t-body mt-4 !text-xs text-white/70">
-                  Always confirm the amount and payment method before completing
-                  a transaction. Payment options can change, so current
-                  information displayed by the operator takes priority.
-                </p>
-              </div>
 
-              <div
-                className="reveal flex items-center justify-center"
-                data-reveal="right"
-              >
-                <div className="relative w-full max-w-[440px]">
-                  <div
-                    className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
-                    aria-hidden="true"
-                  />
-                  <div
-                    className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
-                    aria-hidden="true"
-                  />
-                  <Image
-                    src="/images/bingo/deposit.png"
-                    alt="Deposits for Online Bingo"
-                    width={480}
-                    height={360}
-                    className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
-                  />
-                  <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                    <Icon name="wallet" /> Instant Deposit
+                <div
+                  className="reveal flex items-center justify-center"
+                  data-reveal="right"
+                >
+                  <div className="relative w-full max-w-[260px] sm:max-w-[280px] aspect-[2/3]">
+                    <div
+                      className="pointer-events-none absolute -inset-4 -z-10 rounded-full bg-crimson/20 blur-3xl"
+                      aria-hidden="true"
+                    />
+                    <div
+                      className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/15 blur-2xl"
+                      aria-hidden="true"
+                    />
+                    <Image
+                      src="/images/bingo-new/d.png"
+                      alt="Deposits for Online Bingo"
+                      width={280}
+                      height={420}
+                      sizes="(max-width: 640px) 260px, 280px"
+                      className="relative z-10 block h-full w-full object-contain filter drop-shadow-[0_20px_40px_rgba(0,0,0,0.85)] transition-transform duration-500 hover:scale-[1.03]"
+                    />
+                    <div className="absolute -bottom-2 right-2 z-20 flex items-center gap-1.5 rounded-full border border-gold/25 bg-surface/95 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
+                      <Icon name="wallet" className="h-3.5 w-3.5 text-gold" />{" "}
+                      Instant Deposit
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
 
             {/* Withdrawals Row */}
-            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div
-                className="reveal order-2 lg:order-1 flex items-center justify-center"
-                data-reveal="left"
-              >
-                <div className="relative w-full max-w-[440px]">
-                  <div
-                    className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
-                    aria-hidden="true"
-                  />
-                  <div
-                    className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
-                    aria-hidden="true"
-                  />
-                  <Image
-                    src="/images/bingo/withdraw.png"
-                    alt="How to Withdraw Bingo Winnings"
-                    width={480}
-                    height={360}
-                    className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
-                  />
-                  <div className="absolute -bottom-3 left-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                    <Icon name="arrow-right" /> Secure Cashouts
+            <div className="rounded-3xl border border-white/10 bg-surface/55 p-6 sm:p-8 lg:p-10 backdrop-blur-md shadow-2xl transition-colors duration-300 hover:border-gold/25">
+              <div className="grid items-center gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
+                <div
+                  className="reveal order-2 lg:order-1 flex items-center justify-center"
+                  data-reveal="left"
+                >
+                  <div className="relative w-full max-w-[260px] sm:max-w-[280px] aspect-[2/3]">
+                    <div
+                      className="pointer-events-none absolute -inset-4 -z-10 rounded-full bg-crimson/20 blur-3xl"
+                      aria-hidden="true"
+                    />
+                    <div
+                      className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/15 blur-2xl"
+                      aria-hidden="true"
+                    />
+                    <Image
+                      src="/images/bingo-new/w.png"
+                      alt="How to Withdraw Bingo Winnings"
+                      width={280}
+                      height={420}
+                      sizes="(max-width: 640px) 260px, 280px"
+                      className="relative z-10 block h-full w-full object-contain filter drop-shadow-[0_20px_40px_rgba(0,0,0,0.85)] transition-transform duration-500 hover:scale-[1.03]"
+                    />
+                    <div className="absolute -bottom-2 left-2 z-20 flex items-center gap-1.5 rounded-full border border-gold/25 bg-surface/95 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
+                      <Icon
+                        name="arrow-right"
+                        className="h-3.5 w-3.5 text-gold"
+                      />{" "}
+                      Secure Cashouts
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="reveal order-1 lg:order-2" data-reveal="right">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/10 text-gold">
-                    <Icon name="arrow-right" />
+                <div className="reveal order-1 lg:order-2" data-reveal="right">
+                  <div className="flex items-center gap-3.5">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gold/25 bg-gold/10 text-gold shadow-sm">
+                      <Icon name="arrow-right" className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-gold/80">
+                        Cashout Guide
+                      </p>
+                      <h3 className="t-h3 mt-0.5">
+                        How to Withdraw Bingo Winnings
+                      </h3>
+                    </div>
                   </div>
-                  <h3 className="t-h3">How to Withdraw Bingo Winnings</h3>
+                  <p className="mt-4 text-sm leading-relaxed text-white/80">
+                    If you receive an eligible balance from your online gaming
+                    activity, you should understand the withdrawal process
+                    before making a deposit. A typical withdrawal process
+                    includes:
+                  </p>
+                  <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
+                    {[
+                      "Log in to your account.",
+                      "Open the withdrawal or cashier section.",
+                      "Select the available withdrawal method.",
+                      "Enter the withdrawal amount and check details.",
+                      "Submit request & complete any required verification.",
+                      "Wait for transaction processing.",
+                    ].map((step, idx) => (
+                      <div
+                        key={step}
+                        className="flex items-start gap-2.5 rounded-xl border border-white/8 bg-white/[0.03] px-3.5 py-2.5 text-xs sm:text-[13px] text-white/90"
+                      >
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-gold/15 font-display text-[11px] font-bold text-gold">
+                          {idx + 1}
+                        </span>
+                        <span className="leading-snug">{step}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-white/8 bg-black/25 px-4 py-3 text-xs leading-relaxed text-white/65">
+                    <Icon
+                      name="badge-check"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-gold/80"
+                    />
+                    <p>
+                      Withdrawal times depend on the selected payment method,
+                      account verification, transaction checks, and platform
+                      requirements. Make sure your account information is
+                      accurate before requesting a withdrawal.
+                    </p>
+                  </div>
                 </div>
-                <p className="t-body !text-sm">
-                  If you receive an eligible balance from your online gaming
-                  activity, you should understand the withdrawal process before
-                  making a deposit. A typical withdrawal process includes:
-                </p>
-                <div className="mt-4 space-y-2 text-xs text-white/80">
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">1.</span> Log in to
-                    your account.
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">2.</span> Open the
-                    withdrawal or cashier section.
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">3.</span> Select the
-                    available withdrawal method.
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">4.</span> Enter the
-                    withdrawal amount and check details.
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">5.</span> Submit
-                    request &amp; complete any required verification.
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-gold font-bold">6.</span> Wait for
-                    transaction processing.
-                  </div>
-                </div>
-                <p className="t-body mt-4 !text-xs text-white/70">
-                  Withdrawal times depend on the selected payment method,
-                  account verification, transaction checks, and platform
-                  requirements. Make sure your account information is accurate
-                  before requesting a withdrawal.
-                </p>
               </div>
             </div>
           </div>
@@ -1185,58 +1415,43 @@ export default function BingoGamesNamibiaPage() {
 
       {/* ── 13. Tips for New Bingo Players ── */}
       <section className="section section-deferred">
-        <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="wrap grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div data-reveal="left" className="reveal">
             <p className="eyebrow"># Beginner Advice</p>
             <h2 className="t-h2 mt-2">
               Tips for <span className="text-gold-grad">New Bingo Players</span>
             </h2>
-            <p className="t-body mt-4">
+            <p className="mt-4 text-sm leading-relaxed text-white/80">
               If you are new to Play Bingo Games Online in Namibia, start by
               understanding the rules rather than immediately focusing on
               winning. Consider these basic practices:
             </p>
-            <div className="mt-6 space-y-2.5 text-xs text-white/80">
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Read the complete game instructions.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Start with a budget you are comfortable with.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Understand the ticket price before confirming.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Check the winning pattern.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Know how results are displayed.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Keep track of your spending.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Take regular breaks.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>Never chase previous losses.</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Icon name="check" className="text-gold shrink-0 mt-0.5" />
-                <span>
-                  Do not treat bingo as a source of guaranteed income.
-                </span>
-              </div>
-            </div>
-            <p className="t-body mt-4 !text-xs text-white/70">
+
+            <ol className="mt-6 space-y-2.5">
+              {[
+                "Read the complete game instructions.",
+                "Start with a budget you are comfortable with.",
+                "Understand the ticket price before confirming.",
+                "Check the winning pattern.",
+                "Know how results are displayed.",
+                "Keep track of your spending.",
+                "Take regular breaks.",
+                "Never chase previous losses.",
+                "Do not treat bingo as a source of guaranteed income.",
+              ].map((tip, idx) => (
+                <li
+                  key={tip}
+                  className="flex items-center gap-3.5 text-sm text-white/85"
+                >
+                  <span className="font-display text-xs font-bold tracking-wider text-gold/85 w-5 shrink-0">
+                    {String(idx + 1).padStart(2, "0")}
+                  </span>
+                  <span>{tip}</span>
+                </li>
+              ))}
+            </ol>
+
+            <p className="mt-5 border-l-2 border-gold/50 pl-3.5 text-xs leading-relaxed text-white/65">
               The outcome of a bingo game cannot be guaranteed, so responsible
               participation is important.
             </p>
@@ -1246,25 +1461,27 @@ export default function BingoGamesNamibiaPage() {
             data-reveal="right"
             className="reveal flex items-center justify-center"
           >
-            <div className="relative w-full max-w-[480px]">
+            <div className="relative w-full max-w-[280px] sm:max-w-[310px] aspect-[640/894]">
               <div
-                className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-crimson/25 blur-3xl"
+                className="pointer-events-none absolute -inset-4 -z-10 rounded-full bg-crimson/20 blur-3xl"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/20 blur-2xl"
+                className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-gold/15 blur-2xl"
                 aria-hidden="true"
               />
               <Image
-                src="/images/bingo/5.png"
-                width={500}
-                height={400}
+                src="/images/bingo-new/7.png"
+                width={310}
+                height={433}
+                sizes="(max-width: 640px) 280px, 310px"
                 loading="lazy"
                 alt="Bingo beginner tips"
-                className="relative z-10 h-auto w-full object-contain filter drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)] transition-transform duration-700 hover:scale-[1.03]"
+                className="relative z-10 block h-full w-full object-contain filter drop-shadow-[0_20px_40px_rgba(0,0,0,0.85)] transition-transform duration-500 hover:scale-[1.03]"
               />
-              <div className="absolute -bottom-3 right-4 z-20 flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
-                <Icon name="sparkles" /> Smart Play
+              <div className="absolute -bottom-2 right-2 z-20 flex items-center gap-1.5 rounded-full border border-gold/25 bg-surface/95 px-3.5 py-1.5 text-xs font-medium text-snow shadow-xl backdrop-blur-md">
+                <Icon name="sparkles" className="h-3.5 w-3.5 text-gold" /> Smart
+                Play
               </div>
             </div>
           </div>

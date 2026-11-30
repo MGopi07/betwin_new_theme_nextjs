@@ -10,10 +10,12 @@ import { useDynamicSupport } from "@/hooks/useDynamicSupport";
 export function Footer() {
   const pathname = usePathname();
   const isContactPage = pathname === "/contact";
-  const { whatsapp, phone, email, getWhatsappUrl } = useDynamicSupport();
+  const { whatsapp = "", phone = "", email = "", getWhatsappUrl } = useDynamicSupport();
   const supportHref = getRouteUrl("support");
-  const phoneHref = `tel:${phone.replace(/[^\d+]/g, "")}`;
-  const hasWhatsapp = Boolean(whatsapp.replace(/\D/g, ""));
+  const phoneStr = String(phone || "");
+  const whatsappStr = String(whatsapp || "");
+  const phoneHref = `tel:${phoneStr.replace(/[^\d+]/g, "")}`;
+  const hasWhatsapp = Boolean(whatsappStr.replace(/\D/g, ""));
 
   return (
     <footer className="site-footer section-deferred">
@@ -34,28 +36,32 @@ export function Footer() {
               </p>
             </div>
             <ul className="footer-contact-list">
-              <li>
-                <a href={`mailto:${SITE.email}`} className="contact-tile">
-                  <span className="icon-badge">
-                    <Icon name="mail" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="contact-tile-label">Email us</span>
-                    <span className="contact-tile-value">{SITE.email}</span>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href={phoneHref} className="contact-tile">
-                  <span className="icon-badge">
-                    <Icon name="phone" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="contact-tile-label">Call us</span>
-                    <span className="contact-tile-value">{SITE.phone}</span>
-                  </span>
-                </a>
-              </li>
+              {email && (
+                <li>
+                  <a href={`mailto:${email}`} className="contact-tile">
+                    <span className="icon-badge">
+                      <Icon name="mail" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="contact-tile-label">Email us</span>
+                      <span className="contact-tile-value">{email}</span>
+                    </span>
+                  </a>
+                </li>
+              )}
+              {phone && (
+                <li>
+                  <a href={phoneHref} className="contact-tile">
+                    <span className="icon-badge">
+                      <Icon name="phone" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="contact-tile-label">Call us</span>
+                      <span className="contact-tile-value">{phone}</span>
+                    </span>
+                  </a>
+                </li>
+              )}
               {hasWhatsapp && (
                 <li>
                   <a

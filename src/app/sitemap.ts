@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
-import { POSTS } from "@/data/posts";
+import { blogService } from "@/lib/api/services/blog.service";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes = [
     "",
     "/about",
@@ -14,17 +14,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
   ].map((route) => ({
     url: `${SITE.baseUrl}${route}`,
-    lastModified: new Date("2026-11-26"),
+    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: route === "" ? 1.0 : 0.8,
   }));
 
-  const postRoutes = POSTS.map((post) => ({
-    url: `${SITE.baseUrl}/updates/${post.slug}`,
-    lastModified: new Date("2026-11-26"),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
+  // Fetch blog slugs from API for dynamic sitemap entries
+  let postRoutes: MetadataRoute.Sitemap = [];
+  try {
+    const res = await blogService.list({ per_page: 50 });
+    postRoutes = res.data.map((post) => ({
+      url: `${SITE.baseUrl}/updates/${post.slug}`,
+      lastModified: post.published_at ? new Date(post.published_at) : new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    }));
+  } catch {
+    // API unavailable — sitemap will only include static routes
+  }
 
   return [...staticRoutes, ...postRoutes];
 }

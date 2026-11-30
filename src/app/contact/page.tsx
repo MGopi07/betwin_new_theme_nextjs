@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { Icon } from "@/components/ui/Icon";
 import { ContactForm } from "@/components/contact/ContactForm";
+import { ContactInfoTiles } from "@/components/contact/ContactInfoTiles";
 import { SITE, supportUrl } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -13,8 +14,10 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const phoneHref = `tel:${SITE.phone.replace(/[^\d+]/g, "")}`;
-  const hasWhatsapp = Boolean(SITE.whatsapp.replace(/\D/g, ""));
+  const phoneStr = String(SITE.phone || "");
+  const whatsappStr = String(SITE.whatsapp || "");
+  const phoneHref = `tel:${phoneStr.replace(/[^\d+]/g, "")}`;
+  const hasWhatsapp = Boolean(whatsappStr.replace(/\D/g, ""));
 
   return (
     <>
@@ -64,50 +67,7 @@ export default function ContactPage() {
               friendly support team.
             </p>
 
-            <ul className="mt-8 grid gap-3">
-              <li>
-                <a href={`mailto:${SITE.email}`} className="contact-tile">
-                  <span className="icon-badge">
-                    <Icon name="mail" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="contact-tile-label">Email us</span>
-                    <span className="contact-tile-value">{SITE.email}</span>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href={phoneHref} className="contact-tile">
-                  <span className="icon-badge">
-                    <Icon name="phone" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="contact-tile-label">Call us</span>
-                    <span className="contact-tile-value">{SITE.phone}</span>
-                  </span>
-                </a>
-              </li>
-              {hasWhatsapp && (
-                <li>
-                  <a
-                    href={supportUrl()}
-                    target="_blank"
-                    rel="noopener"
-                    className="contact-tile"
-                  >
-                    <span className="icon-badge">
-                      <Icon name="message-circle" />
-                    </span>
-                    <span className="min-w-0">
-                      <span className="contact-tile-label">Live chat</span>
-                      <span className="contact-tile-value">
-                        Chat on WhatsApp
-                      </span>
-                    </span>
-                  </a>
-                </li>
-              )}
-            </ul>
+            <ContactInfoTiles />
 
             <div className="card mt-6 flex items-start gap-4 p-5">
               <span className="icon-badge">

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { SITE } from "@/data/site";
 import { Icon } from "@/components/ui/Icon";
+import { contactService } from "@/lib/api/services/contact.service";
 
 interface FormErrors {
   name?: string;
@@ -61,18 +62,15 @@ export function ContactForm() {
       return;
     }
 
-    if (SITE.contactEndpoint) {
+    if (SITE.contactEndpoint || true /* always use API */) {
       setSubmitting(true);
       try {
-        const res = await fetch(SITE.contactEndpoint, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({ name, email, topic, message }),
+        await contactService.submit({
+          name,
+          email,
+          subject: topic,
+          message,
         });
-        if (!res.ok) throw new Error(String(res.status));
         setName("");
         setEmail("");
         setTopic("");
@@ -81,10 +79,11 @@ export function ContactForm() {
           type: "success",
           text: `Thanks, ${name.trim()}! Your message has been sent – we'll reply to ${email} soon.`,
         });
-      } catch {
+      } catch (err: unknown) {
+        const msg = err instanceof Error ? err.message : null;
         setStatus({
           type: "error",
-          text: `Sorry, your message couldn't be sent. Please try again, or email us at ${SITE.email}.`,
+          text: msg ?? `Sorry, your message couldn't be sent. Please try again, or email us at ${SITE.email}.`,
         });
       } finally {
         setSubmitting(false);
@@ -94,7 +93,7 @@ export function ContactForm() {
 
     const subject = `[BETWIN] ${topic} – ${name.trim()}`;
     const body = `${message.trim()}\n\n—\nName: ${name.trim()}\nEmail: ${email.trim()}`;
-    const number = SITE.whatsapp.replace(/\D/g, "");
+    const number = String(SITE.whatsapp || "").replace(/\D/g, "");
     const url = number
       ? `https://wa.me/${number}?text=${encodeURIComponent(`${subject}\n\n${body}`)}`
       : `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

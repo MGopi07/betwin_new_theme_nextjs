@@ -37,8 +37,8 @@ export const SITE: SiteConfig = {
   blogUrl: "",
   contactEndpoint: "",
   email: "support@betwin.co.na",
-  phone: "+91 98765 43210",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "+91 98765 43210",
+  phone: process.env.NEXT_PUBLIC_PHONE || "",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "",
   legal: {
     terms: "",
     privacy: "",
@@ -123,7 +123,8 @@ export const NAV_LINKS: NavItem[] = [
 ];
 
 export function supportUrl(message = ""): string {
-  const number = (SITE.whatsapp || SITE.phone).replace(/\D/g, "");
+  const phoneVal = String(SITE.whatsapp || SITE.phone || "");
+  const number = phoneVal.replace(/\D/g, "");
   if (number) {
     return `https://wa.me/${number}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
   }

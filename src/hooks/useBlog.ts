@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, useTransition } from "react";
-import { blogService } from "@/lib/api/services/blog.service";
+import { blogService } from "@/lib/api/blog";
 import type {
   BlogPostSummary,
   BlogCategory,

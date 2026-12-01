@@ -6,9 +6,9 @@
  *   import type { BlogPost, WhatsAppConfig } from "@/lib/api";
  */
 
-export { blogService }    from "@/lib/api/services/blog.service";
-export { contactService } from "@/lib/api/services/contact.service";
-export { whatsappService } from "@/lib/api/services/whatsapp.service";
+export { blogService }    from "@/lib/api/blog";
+export { contactService } from "@/lib/api/contact";
+export { whatsappService } from "@/lib/api/whatsapp";
 
 export { apiClient, ApiError, buildQuery } from "@/lib/api/client";
 

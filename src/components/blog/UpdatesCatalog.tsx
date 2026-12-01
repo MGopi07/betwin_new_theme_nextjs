@@ -94,60 +94,101 @@ export function UpdatesCatalog() {
     <section id="latest" className="section !pt-4 sm:!pt-8">
       <div className="wrap">
         {/* ── Filters ── */}
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-surface/55 p-3 sm:p-4 backdrop-blur-md lg:flex-row lg:items-center lg:justify-between">
           {/* Category pills */}
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+          <div
+            className="flex flex-wrap items-center gap-2"
+            role="group"
+            aria-label="Filter by category"
+          >
             <button
+              type="button"
               onClick={() => filterByCategory("")}
-              className={`tag cursor-pointer transition-colors ${
-                !category ? "border-gold/60 text-gold" : "hover:border-gold/40 hover:text-gold"
+              aria-pressed={!category}
+              className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+                !category
+                  ? "border-crimson bg-crimson text-white shadow-[0_0_20px_-4px_rgba(228,6,59,0.6)]"
+                  : "border-white/10 bg-white/[0.03] text-white/75 hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
               }`}
             >
               All
             </button>
-            {categories.map((cat) => (
-              <button
-                key={cat.slug}
-                onClick={() => filterByCategory(cat.slug)}
-                className={`tag cursor-pointer transition-colors ${
-                  category === cat.slug
-                    ? "border-gold/60 text-gold"
-                    : "hover:border-gold/40 hover:text-gold"
-                }`}
-              >
-                {cat.name}
-                <span className="ml-1 opacity-60">({cat.blogs_count})</span>
-              </button>
-            ))}
+            {categories.map((cat) => {
+              const isActive = category === cat.slug;
+              return (
+                <button
+                  key={cat.slug}
+                  type="button"
+                  onClick={() => filterByCategory(cat.slug)}
+                  aria-pressed={isActive}
+                  className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold capitalize transition-all cursor-pointer ${
+                    isActive
+                      ? "border-crimson bg-crimson text-white shadow-[0_0_20px_-4px_rgba(228,6,59,0.6)]"
+                      : "border-white/10 bg-white/[0.03] text-white/75 hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
+                  }`}
+                >
+                  <span>{cat.name}</span>
+                  <span
+                    className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none ${
+                      isActive
+                        ? "bg-black/25 text-white"
+                        : "bg-white/10 text-white/65"
+                    }`}
+                  >
+                    {cat.blogs_count}
+                  </span>
+                </button>
+              );
+            })}
           </div>
 
           {/* Search */}
-          <form
-            role="search"
-            className="relative flex items-center"
-            onSubmit={(e) => {
-              e.preventDefault();
-              const q = (e.currentTarget.querySelector("input") as HTMLInputElement).value;
-              filterBySearch(q);
-            }}
-          >
-            <input
-              type="search"
-              defaultValue={search}
-              placeholder="Search articles…"
-              className="input !py-2 !pl-3.5 !pr-10 !text-sm w-56"
-              onChange={(e) => {
-                if (e.target.value === "") filterBySearch("");
+          <search className="w-full lg:w-72 shrink-0">
+            <form
+              role="search"
+              className="relative flex items-center"
+              onSubmit={(e) => {
+                e.preventDefault();
+                const q = (
+                  e.currentTarget.querySelector("input") as HTMLInputElement
+                ).value;
+                filterBySearch(q);
               }}
-            />
-            <button
-              type="submit"
-              aria-label="Search"
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:text-snow transition"
             >
-              <Icon name="arrow-right" className="h-4 w-4" />
-            </button>
-          </form>
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-white/45"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                aria-label="Search articles"
+                defaultValue={search}
+                placeholder="Search articles…"
+                className="block w-full rounded-xl border border-white/12 bg-black/35 py-2.5 pl-10 pr-11 text-sm text-white placeholder:text-white/40 transition-colors focus:border-crimson focus:bg-black/50 focus:outline-none"
+                onChange={(e) => {
+                  if (e.target.value === "") filterBySearch("");
+                }}
+              />
+              <button
+                type="submit"
+                aria-label="Search"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 flex h-7 w-7 items-center justify-center rounded-lg bg-white/8 text-white/70 transition-colors hover:bg-crimson hover:text-white cursor-pointer"
+              >
+                <Icon name="arrow-right" className="h-3.5 w-3.5" />
+              </button>
+            </form>
+          </search>
         </div>
 
         {/* ── States ── */}

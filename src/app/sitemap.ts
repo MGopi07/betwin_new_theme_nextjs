@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
-import { blogService } from "@/lib/api/services/blog.service";
+import { blogService } from "@/lib/api/blog";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes = [

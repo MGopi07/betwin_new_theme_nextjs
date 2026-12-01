@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { whatsappService } from "@/lib/api/services/whatsapp.service";
-import { contactService } from "@/lib/api/services/contact.service";
+import { whatsappService } from "@/lib/api/whatsapp";
+import { contactService } from "@/lib/api/contact";
 import { SITE, supportUrl } from "@/data/site";
 
 export interface DynamicSupportContact {

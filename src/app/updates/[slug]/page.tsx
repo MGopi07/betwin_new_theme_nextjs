@@ -6,7 +6,7 @@ import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { Icon } from "@/components/ui/Icon";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { ArticleShare } from "@/components/blog/ArticleShare";
-import { blogService } from "@/lib/api/services/blog.service";
+import { blogService } from "@/lib/api/blog";
 import { SITE } from "@/data/site";
 import type { BlogPostSummary } from "@/lib/api/types";
 

@@ -36,8 +36,7 @@ export function BlogCard({
         <Image
           src={image}
           alt={post.image_alt || post.title}
-          width={featured ? 720 : 450}
-          height={featured ? 480 : 320}
+          fill
           loading={featured ? "eager" : "lazy"}
           sizes={
             featured
@@ -50,17 +49,36 @@ export function BlogCard({
         </span>
       </div>
       <div className="blog-body">
-        <div className="post-meta">
-          <span>BETWIN Team</span>
-          <span className="post-dot" aria-hidden="true" />
-          {post.read_time && <span>{post.read_time} min read</span>}
-          {dateFormatted && (
-            <>
+        {(dateFormatted || post.read_time) && (
+          <div className="post-meta">
+            {dateFormatted && (
+              <span className="inline-flex items-center gap-1.5">
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  className="shrink-0 opacity-80"
+                >
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M16 2v4" />
+                  <path d="M8 2v4" />
+                  <path d="M3 10h18" />
+                </svg>
+                <span>{dateFormatted}</span>
+              </span>
+            )}
+            {dateFormatted && post.read_time && (
               <span className="post-dot" aria-hidden="true" />
-              <span>{dateFormatted}</span>
-            </>
-          )}
-        </div>
+            )}
+            {post.read_time && <span>{post.read_time} min read</span>}
+          </div>
+        )}
         <h3 className="blog-title">
           <Link href={`/updates/${post.slug}`} className="stretched">
             {post.title}

@@ -2,7 +2,7 @@
 
 import { useDynamicSupport } from "@/hooks/useDynamicSupport";
 import { Icon } from "@/components/ui/Icon";
-import { whatsappService } from "@/lib/api/services/whatsapp.service";
+import { whatsappService } from "@/lib/api/whatsapp";
 
 export function ContactInfoTiles() {
   const { whatsapp, phone, email, getWhatsappUrl, enabled } = useDynamicSupport();

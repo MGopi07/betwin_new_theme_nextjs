@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { useDynamicSupport } from "@/hooks/useDynamicSupport";
-import { whatsappService } from "@/lib/api/services/whatsapp.service";
+import { whatsappService } from "@/lib/api/whatsapp";
 
 export function FloatingActions() {
   const [showTop, setShowTop] = useState(false);

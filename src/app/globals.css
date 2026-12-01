@@ -73,6 +73,70 @@
   color: #ff7094;
 }
 
+/* Chamfered Contact Form Inputs */
+.cf-chamfer-wrap {
+  position: relative;
+  padding: 1.5px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.22);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.cf-chamfer-wrap:hover {
+  background: rgba(255, 255, 255, 0.36);
+}
+
+.cf-chamfer-wrap:focus-within {
+  background: #E4063B;
+}
+
+.cf-chamfer-wrap[data-invalid="true"] {
+  background: #ff4d6d;
+}
+
+.cf-chamfer-input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 8.5px;
+  background: #141418;
+  color: #ffffff;
+  font: inherit;
+  font-size: max(1rem, 0.9375rem);
+  line-height: 1.5;
+  outline: none;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 13px), calc(100% - 13px) 100%, 0 100%);
+}
+
+.cf-chamfer-input::placeholder {
+  color: rgba(255, 255, 255, 0.38);
+}
+
+textarea.cf-chamfer-input {
+  min-height: 140px;
+  resize: vertical;
+}
+
+[data-theme="light"] .cf-chamfer-wrap {
+  background: rgba(15, 23, 42, 0.22);
+}
+
+[data-theme="light"] .cf-chamfer-wrap:focus-within {
+  background: #E4063B;
+}
+
+[data-theme="light"] .cf-chamfer-input {
+  background: #F8FAFC;
+  color: #0F172A;
+}
+
+[data-theme="light"] .cf-chamfer-input::placeholder {
+  color: rgba(15, 23, 42, 0.45);
+}
+
 @media (min-width: 1025px) {
   #menuBtn,
   #menuBackdrop,

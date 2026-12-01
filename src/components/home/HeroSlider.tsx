@@ -145,7 +145,7 @@ export function HeroSlider() {
             />
 
             <Image
-              src="/images/new_banner/casino-update.png"
+              src="/images/new_banner/casino-update1.png"
               alt="BETWIN premium games showcase"
               width={700}
               height={700}
